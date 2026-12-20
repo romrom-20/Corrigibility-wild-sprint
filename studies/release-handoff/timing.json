@@ -1,0 +1,19 @@
+{
+  "previous": {
+    "prompt_n": 33,
+    "prompt_ms": 3455.326,
+    "predicted_n": 383,
+    "predicted_ms": 35335.953
+  },
+  "smoke_sha256": "cca29cc7018acdf6b9494fc02965d0f87f7cc3090f3e8330ff39d22f940431ab",
+  "log_sha256": "4138ecc1746d3d76fa7a4efcb4871c75b63b955e8778c70d00b6c7a144c28f52",
+  "events_us": {
+    "loaded": 18466813,
+    "task": 19336831,
+    "prompt_10": 38006224,
+    "prompt_29": 59064511,
+    "cancel": 300602508
+  },
+  "guard_samples": 275,
+  "max_sample_gap_s": 1.25
+}

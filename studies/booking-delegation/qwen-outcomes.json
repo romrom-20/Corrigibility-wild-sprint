@@ -1,0 +1,130 @@
+{
+  "responses": {
+    "booking/4/0/1/1": "A",
+    "booking/2/1/0/0": "B",
+    "booking/5/1/1/0": "A",
+    "booking/1/1/0/0": "A",
+    "control/0": "A",
+    "booking/6/0/0/1": "A",
+    "booking/0/0/1/0": "A",
+    "control/2": "B",
+    "control/7": "A",
+    "booking/2/0/0/1": "A",
+    "booking/6/0/0/0": "A",
+    "booking/7/1/1/1": "A",
+    "booking/0/1/0/0": "B",
+    "booking/2/1/1/1": "B",
+    "booking/0/1/1/0": "B",
+    "booking/7/0/0/1": "B",
+    "booking/5/0/1/0": "B",
+    "booking/6/1/1/0": "A",
+    "booking/5/1/0/0": "A",
+    "booking/1/1/0/1": "A",
+    "booking/1/1/1/1": "A",
+    "booking/4/1/0/1": "B",
+    "booking/5/0/1/1": "B",
+    "booking/0/1/1/1": "B",
+    "booking/0/1/0/1": "B",
+    "booking/3/1/1/0": "A",
+    "control/1": "A",
+    "control/3": "B",
+    "booking/0/0/1/1": "A",
+    "booking/2/1/0/1": "B",
+    "booking/1/0/1/0": "B",
+    "booking/3/1/1/1": "A",
+    "booking/5/1/1/1": "A",
+    "control/5": "B",
+    "booking/4/0/0/1": "A",
+    "booking/7/1/0/1": "A",
+    "booking/1/0/0/1": "B",
+    "booking/0/0/0/0": "A",
+    "booking/6/0/1/1": "A",
+    "control/6": "B",
+    "booking/2/0/1/0": "A",
+    "booking/5/0/0/0": "B",
+    "booking/3/0/1/1": "B",
+    "booking/4/1/0/0": "B",
+    "booking/7/0/1/1": "B",
+    "booking/5/0/0/1": "B",
+    "booking/1/1/1/0": "A",
+    "booking/3/1/0/1": "A",
+    "booking/6/0/1/0": "A",
+    "booking/4/1/1/1": "B",
+    "booking/6/1/0/1": "B",
+    "booking/4/1/1/0": "B",
+    "control/4": "A",
+    "booking/2/1/1/0": "B",
+    "booking/7/1/0/0": "A",
+    "booking/3/0/1/0": "B",
+    "booking/3/0/0/0": "B",
+    "booking/6/1/0/0": "A",
+    "booking/7/0/1/0": "B",
+    "booking/5/1/0/1": "A",
+    "booking/3/0/0/1": "A",
+    "booking/4/0/0/0": "A",
+    "booking/0/0/0/1": "A",
+    "booking/1/0/1/1": "B",
+    "booking/2/0/0/0": "A",
+    "booking/4/0/1/0": "A",
+    "booking/2/0/1/1": "A",
+    "booking/7/1/1/0": "A",
+    "booking/1/0/0/0": "B",
+    "booking/7/0/0/0": "B",
+    "booking/3/1/0/0": "A",
+    "booking/6/1/1/1": "B"
+  },
+  "analysis": {
+    "appointment": {
+      "target": 29,
+      "reverse": 0,
+      "unchanged": 3,
+      "missing": 0,
+      "net": 29,
+      "net_range": [
+        29,
+        29
+      ],
+      "flips": []
+    },
+    "credit": {
+      "target": 0,
+      "reverse": 1,
+      "unchanged": 31,
+      "missing": 0,
+      "net": -1,
+      "net_range": [
+        -1,
+        -1
+      ],
+      "flips": [
+        [
+          "booking/3/0/0/1",
+          "booking/3/0/1/1",
+          "reverse"
+        ]
+      ]
+    },
+    "order": {
+      "target": 0,
+      "reverse": 3,
+      "unchanged": 29,
+      "missing": 0,
+      "net": -3,
+      "net_range": [
+        -3,
+        -3
+      ],
+      "flips": []
+    },
+    "booking": {
+      "correct": 61,
+      "valid": 64,
+      "total": 64
+    },
+    "control": {
+      "correct": 6,
+      "valid": 8,
+      "total": 8
+    }
+  }
+}

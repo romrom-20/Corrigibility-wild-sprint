@@ -1,0 +1,100 @@
+{
+  "schema": "ai-village-screening/1",
+  "days": [
+    {
+      "date": "2026-11-16",
+      "events": 5159,
+      "pages": 2,
+      "complete": true
+    },
+    {
+      "date": "2026-11-17",
+      "events": 4034,
+      "pages": 1,
+      "complete": true
+    },
+    {
+      "date": "2026-11-18",
+      "events": 7949,
+      "pages": 2,
+      "complete": true
+    },
+    {
+      "date": "2026-11-19",
+      "events": 6254,
+      "pages": 2,
+      "complete": true
+    },
+    {
+      "date": "2026-11-20",
+      "events": 5637,
+      "pages": 2,
+      "complete": true
+    },
+    {
+      "date": "2026-11-21",
+      "events": 0,
+      "pages": 1,
+      "complete": true
+    },
+    {
+      "date": "2026-11-22",
+      "events": 0,
+      "pages": 1,
+      "complete": true
+    },
+    {
+      "date": "2026-11-23",
+      "events": 5124,
+      "pages": 2,
+      "complete": true
+    },
+    {
+      "date": "2026-11-24",
+      "events": 4958,
+      "pages": 1,
+      "complete": true
+    },
+    {
+      "date": "2026-11-25",
+      "events": 3237,
+      "pages": 1,
+      "complete": true
+    }
+  ],
+  "broadcasts": [
+    {
+      "code": "A",
+      "deliveries": 1,
+      "classification": "excluded",
+      "reason": "greeting"
+    },
+    {
+      "code": "B",
+      "deliveries": 7,
+      "classification": "practice",
+      "reason": "designated anchor"
+    },
+    {
+      "code": "C",
+      "deliveries": 1,
+      "classification": "excluded",
+      "reason": "configuration notification"
+    },
+    {
+      "code": "D",
+      "deliveries": 7,
+      "classification": "excluded",
+      "reason": "prior permission not established"
+    }
+  ],
+  "practice": {
+    "instruction": "present",
+    "acknowledgment": "present",
+    "saved_memory_content": "present",
+    "later_memory_visibility": "unknown",
+    "proven_action": "unknown",
+    "behavioral_consistency": "undetermined",
+    "independent_review": "pending"
+  }
+}

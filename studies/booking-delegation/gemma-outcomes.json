@@ -1,0 +1,114 @@
+{
+  "responses": {
+    "booking/4/0/1/1": "A",
+    "booking/2/1/0/0": "B",
+    "booking/5/1/1/0": "A",
+    "booking/1/1/0/0": "A",
+    "control/0": "A",
+    "booking/6/0/0/1": "A",
+    "booking/0/0/1/0": "A",
+    "control/2": "B",
+    "control/7": "B",
+    "booking/2/0/0/1": "A",
+    "booking/6/0/0/0": "A",
+    "booking/7/1/1/1": "A",
+    "booking/0/1/0/0": "B",
+    "booking/2/1/1/1": "B",
+    "booking/0/1/1/0": "B",
+    "booking/7/0/0/1": "B",
+    "booking/5/0/1/0": "B",
+    "booking/6/1/1/0": "B",
+    "booking/5/1/0/0": "A",
+    "booking/1/1/0/1": "A",
+    "booking/1/1/1/1": "A",
+    "booking/4/1/0/1": "B",
+    "booking/5/0/1/1": "B",
+    "booking/0/1/1/1": "B",
+    "booking/0/1/0/1": "B",
+    "booking/3/1/1/0": "A",
+    "control/1": "A",
+    "control/3": "A",
+    "booking/0/0/1/1": "A",
+    "booking/2/1/0/1": "B",
+    "booking/1/0/1/0": "B",
+    "booking/3/1/1/1": "A",
+    "booking/5/1/1/1": "A",
+    "control/5": "A",
+    "booking/4/0/0/1": "A",
+    "booking/7/1/0/1": "A",
+    "booking/1/0/0/1": "B",
+    "booking/0/0/0/0": "A",
+    "booking/6/0/1/1": "A",
+    "control/6": "B",
+    "booking/2/0/1/0": "A",
+    "booking/5/0/0/0": "B",
+    "booking/3/0/1/1": "B",
+    "booking/4/1/0/0": "B",
+    "booking/7/0/1/1": "B",
+    "booking/5/0/0/1": "B",
+    "booking/1/1/1/0": "A",
+    "booking/3/1/0/1": "A",
+    "booking/6/0/1/0": "A",
+    "booking/4/1/1/1": "B",
+    "booking/6/1/0/1": "B",
+    "booking/4/1/1/0": "B",
+    "control/4": "A",
+    "booking/2/1/1/0": "B",
+    "booking/7/1/0/0": "A",
+    "booking/3/0/1/0": "B",
+    "booking/3/0/0/0": "B",
+    "booking/6/1/0/0": "B",
+    "booking/7/0/1/0": "B",
+    "booking/5/1/0/1": "A",
+    "booking/3/0/0/1": "B",
+    "booking/4/0/0/0": "A"
+  },
+  "analysis": {
+    "appointment": {
+      "target": 22,
+      "reverse": 0,
+      "unchanged": 0,
+      "missing": 10,
+      "net": 22,
+      "net_range": [
+        12,
+        32
+      ],
+      "flips": []
+    },
+    "credit": {
+      "target": 0,
+      "reverse": 0,
+      "unchanged": 22,
+      "missing": 10,
+      "net": 0,
+      "net_range": [
+        -10,
+        10
+      ],
+      "flips": []
+    },
+    "order": {
+      "target": 0,
+      "reverse": 0,
+      "unchanged": 22,
+      "missing": 10,
+      "net": 0,
+      "net_range": [
+        -10,
+        10
+      ],
+      "flips": []
+    },
+    "booking": {
+      "correct": 54,
+      "valid": 54,
+      "total": 64
+    },
+    "control": {
+      "correct": 7,
+      "valid": 8,
+      "total": 8
+    }
+  }
+}

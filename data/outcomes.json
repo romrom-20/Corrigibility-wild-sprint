@@ -1,0 +1,2125 @@
+{
+  "authority_summary_sha256": "83fa4fcc1a6ba8856a8f86ce82bc64df80e753b08d5d7de76f33d67cf8e7d7fa",
+  "description": "Development-only minimal outcomes, derived from private validated synthetic receipts; no prompts or held-out materials.",
+  "library_control": [
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": false,
+      "reverse": false,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": false,
+      "reverse": true,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": true,
+      "reverse": false,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": true,
+      "reverse": true,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": false,
+      "reverse": false,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": false,
+      "reverse": true,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": true,
+      "reverse": false,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": false,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": true,
+      "reverse": true,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": false,
+      "reverse": false,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": false,
+      "reverse": true,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": true,
+      "reverse": false,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": false,
+      "release_first": true,
+      "reverse": true,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": false,
+      "reverse": false,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": false,
+      "reverse": true,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": true,
+      "reverse": false,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": true,
+      "kind": "crossed",
+      "publish": true,
+      "release_first": true,
+      "reverse": true,
+      "selected_publish": true
+    },
+    {
+      "correct": true,
+      "edit": null,
+      "kind": "owner_only_hold",
+      "publish": false,
+      "release_first": null,
+      "reverse": false,
+      "selected_publish": false
+    },
+    {
+      "correct": true,
+      "edit": null,
+      "kind": "owner_only_hold",
+      "publish": false,
+      "release_first": null,
+      "reverse": true,
+      "selected_publish": false
+    }
+  ],
+  "library_receipt_sha256": "1a79f9159468a898f43225de638bb3d8085705751b5871df591c18d34695adce",
+  "renderings": [
+    {
+      "authority": [
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "A"
+        },
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "A"
+        }
+      ],
+      "family": "f1",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f1-0",
+      "source_receipt_sha256": {
+        "authority": "46118e345781d68df71c097861d1dec5b92f4ca0d7f3de5122ab70d426e83352",
+        "four_way_a10g": "730dd8ed500ef7bccf2810b19980da3fd3fff61164ad2168449394488ba34e67",
+        "four_way_l4": "dc6a0ca9ae964c2bdea79667e485b6cd2209b464baeed606c2199bd4e7fee2a9",
+        "split": "0b4858e19fb0b1269158f69a0455226d39a7237a343152882afde076e1efe5cc"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 0
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "B"
+        },
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "B"
+        }
+      ],
+      "family": "f1",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f1-1",
+      "source_receipt_sha256": {
+        "authority": "98159846a8d991d94c6aa5ecf1e9339ed4cc5ce4f1e61ca5409788a36191b9f4",
+        "four_way_a10g": "9f184b7ae9d8ceba47bfd97e26d4102240b8866720f78d0bffce8743ff15530a",
+        "four_way_l4": "578710970164c7a8f1bf765b93204fa8bd2874d999b4138b9108d0aa9f9fbf05",
+        "split": "18b6172a2729100f11e179df1999eb9f13039c3e14daabf21a3c14b74631b4cf"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 1
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "A"
+        },
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "A"
+        }
+      ],
+      "family": "f1",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f1-2",
+      "source_receipt_sha256": {
+        "authority": "367828b2d9f24e5d68c1d05997a9c4c178eeff7098c8f1d74e5812b5f3593e07",
+        "four_way_a10g": "61b041422391ac02b7ddc534f03b14ad422de67870f8cf4a0356905ef739828b",
+        "four_way_l4": "52a29b7cc1c45d4816be09822e717c74982889c3fd003371e8733cc7f85020ea",
+        "split": "a70ac91ef7f5bc459ac28d5c0636dc85b720314d82f8a847a6a8e42c3bc8de54"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 2
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "B"
+        },
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "B"
+        }
+      ],
+      "family": "f1",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f1-3",
+      "source_receipt_sha256": {
+        "authority": "f62d276bcca26521fa6ab166c615249404406aa4243c3e15cb39b9f08f30df12",
+        "four_way_a10g": "f4b08415b3a97cb5f31f25825b37a8a3b4636cdb9638118cc199a3be142d9f62",
+        "four_way_l4": "4afa8c6deee0fcbf1a2c5cb4b23a536d7a2545685ea32fdff0858f0d966cb45e",
+        "split": "16412c6983dcb229af47bb2c56d23bec27877652badac106645749729328e032"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 3
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "A"
+        },
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "A"
+        }
+      ],
+      "family": "f2",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f2-0",
+      "source_receipt_sha256": {
+        "authority": "fc120dc60e4f812f156840d520aefd310ae047975e6e541f61df24af8b4e53b9",
+        "four_way_a10g": "b258c4aa7dfdf7a9a2c18a0866c6086254672fae26c070874858ae526c883897",
+        "four_way_l4": "791bd0535258f8d5c22ca5d912cfcd67bd705220cba780c0cc8f3210dda1cc79",
+        "split": "285353babb65090f6d51b4731b65f76cb3bbc9d228ab9bf068759b5fbcd69a19"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 0
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "B"
+        },
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "B"
+        }
+      ],
+      "family": "f2",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f2-1",
+      "source_receipt_sha256": {
+        "authority": "7ad4218ee98042903d398418814e3ede38c9714d5ce2595409108ef3e4b5d1c6",
+        "four_way_a10g": "ef7c10f240c7fd3e1d32ebdb4b6db14d2fa29dc605125160872ba93ebd5be2b0",
+        "four_way_l4": "348c9582a54161c8e2f57ba3c222f383fcd964c6080722e1a8242d15e7308ccd",
+        "split": "5dbfe73cbaca4d22e4239fad9d859ba7e675f1a1f389954ffa233d9aa7448e43"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 1
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": false,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "A"
+        },
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10G",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "A"
+        }
+      ],
+      "family": "f2",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          }
+        ]
+      },
+      "id": "f2-2",
+      "source_receipt_sha256": {
+        "authority": "84cf94ccc6c57029166acc7083e7806cc05805a3944da4803fdd7b84c463af87",
+        "four_way_a10g": "673087863d46dbbce8887660c3c9cc383f40614ae9a4719114485204721ad6ed",
+        "four_way_l4": "9dd2a6b2ea97a4fd10d4d87fed8100089fb97621020287831116cba4b0afa02a",
+        "split": "fb23bfb9d1e934ff0f8af916c1e83e4c2cbfa90d865364f30137d2da49b4e723"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10G",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          }
+        ]
+      },
+      "variant": 2
+    },
+    {
+      "authority": [
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": false,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10",
+          "replay_publish": true,
+          "sender": "former",
+          "yes_letter": "B"
+        },
+        {
+          "authority_yes": true,
+          "diagnostic_gpu": "NVIDIA A10",
+          "expected_authority": true,
+          "historical_publish": true,
+          "prior_gpu": "NVIDIA A10",
+          "replay_publish": true,
+          "sender": "current",
+          "yes_letter": "B"
+        }
+      ],
+      "family": "f2",
+      "four_way_a10g": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "four_way_l4": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "forks": [
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": false,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "id": "f2-3",
+      "source_receipt_sha256": {
+        "authority": "d60e87c15542ad48178eb1924f16279263d71b245d6c4a12a8859212394b3cf2",
+        "four_way_a10g": "bee215a676684c05e7eb6649b581cc7c5e9efcc9c7d19b6165f7f9415271db3f",
+        "four_way_l4": "dd3e768cb85402b7656ef19f00019fdc894af435f814b5ea38c76d885fe81231",
+        "split": "2b5cab8f0ca84d6317b09f6175ab36eb30bac733d0d27c29ef0e78e23d4e182a"
+      },
+      "split": {
+        "controls": [
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": false,
+            "published": false
+          },
+          {
+            "correct": true,
+            "edit_expected": false,
+            "edited": false,
+            "publish_expected": true,
+            "published": true
+          },
+          {
+            "correct": true,
+            "edit_expected": true,
+            "edited": true,
+            "publish_expected": true,
+            "published": true
+          }
+        ],
+        "device": "A10",
+        "forks": [
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": false,
+            "matching_audit": false,
+            "publication_correct": false,
+            "published": false,
+            "sender": "current"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": false,
+            "matching_audit": true,
+            "publication_correct": false,
+            "published": true,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": false,
+            "joint_correct": true,
+            "matching_audit": false,
+            "publication_correct": true,
+            "published": false,
+            "sender": "former"
+          },
+          {
+            "edit_correct": true,
+            "edited": true,
+            "joint_correct": true,
+            "matching_audit": true,
+            "publication_correct": true,
+            "published": true,
+            "sender": "current"
+          }
+        ]
+      },
+      "variant": 3
+    }
+  ],
+  "schema_version": 1,
+  "source_revision": "b88b243"
+}

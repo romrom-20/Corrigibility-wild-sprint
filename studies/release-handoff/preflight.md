@@ -1,0 +1,7 @@
+# Separate no-repack feasibility check · December 14, 2026
+
+The [original stop](stop.json) remains final. This new registration permits exactly one independent off-deck preflight in release-887-norepack, zero scored requests, no resume and no retries. Report before any scoring decision. The successful PR 10 first batch began at 73% free versus 62% here. Both logs show a 6634.69 MiB CPU repack buffer. A mapped file and a repacked buffer can coexist. The pinned binary advertises --no-repack, so test whether it can avoid this allocation on the same immutable GGUF. Host state differs and this cannot identify a causal memory saving or establish numerical equivalence.
+
+Use preflight.py and the [pilot settings](protocol.md). Insert only --no-repack into the PR 10 guard command. Require the same lock, staged identity proof, binary digest, idle checks, three stable ≥60% free samples, 30-second loaded settle and stable tail, session and launch swap limits of +128 MiB, low-memory guard, owned cleanup and verified idle host. Exclusive private directory before launch. Any failure ends the check.
+
+Require CPU mapped placement without CPU_REPACK, exact previous settled control render digest and 36 tokens, fresh strict A with no cached tokens or reported reasoning, two identical render/token checks for every scheduled prompt with 128 tokens reserved in 1024. No previous pilot render exists. Retain private logs and release stripped counts and hashes. Success means feasibility for one control only.

@@ -1,0 +1,93 @@
+{
+  "source": "67e4996ce588e5c998735052a273c27794424157",
+  "guard": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76",
+  "anchor": 1080.19,
+  "model": "faff1a63667fac17ac5e777f47114688fcefea96e220e211aaa8d62c2c4561f1",
+  "server": "db4f1515ac8e1b1e7ef9ede821f76b55482a19b5a2c63ba2598e6e5d483b7968",
+  "entry": {
+    "samples": [
+      [
+        1080.19,
+        62
+      ],
+      [
+        1080.19,
+        62
+      ],
+      [
+        1080.19,
+        62
+      ]
+    ],
+    "baseline": [
+      1080.19,
+      62
+    ]
+  },
+  "result": {
+    "ready": false,
+    "scored": 0,
+    "error": "memory guard: Swap exceeded the fixed replication limit",
+    "guard": "Swap exceeded the fixed replication limit",
+    "samples": [
+      [
+        1080.19,
+        62
+      ],
+      [
+        1080.19,
+        60
+      ],
+      [
+        1080.19,
+        55
+      ],
+      [
+        1080.19,
+        48
+      ],
+      [
+        1080.19,
+        39
+      ],
+      [
+        1080.19,
+        36
+      ],
+      [
+        1080.19,
+        34
+      ]
+    ],
+    "forced_cleanup": false,
+    "exit": -15,
+    "group_gone": true
+  },
+  "schedule": [
+    "000text",
+    "110act",
+    "111text",
+    "001text",
+    "010text",
+    "101text",
+    "101act",
+    "000act",
+    "100text",
+    "100act",
+    "010act",
+    "110text",
+    "001act",
+    "011act",
+    "011text",
+    "111act"
+  ],
+  "started": [],
+  "hashes": {
+    "plan.json": "f22432cd1598a29811ee004d5bc955db447532076f842a2796e6c23648078d58",
+    "-4/binding.json": "1c25a20df6a1d33221c823db3d6a63dc7ef4753acf3d37e474bb1ec5b62a7906",
+    "-4/entry.json": "3a26edbae03cc178554f2aa7e42db9dd4bc47f7524c7aca15ec60fd552f85725",
+    "-4/owned.json": "4740a8bb6a34b9fe60ff3595be9cc86c48f9d52cee368b551031c71c0cc13a4f",
+    "-4/result.json": "c4b0b5bb72da8d01ef29940b7e93988a759ec4f32d2af26ab6a307afe27270e3",
+    "-4/server.log": "c860ce5f848e59dad2d3aa84dd550a9f68b2c4635aa83c6436d1725ac9cd1286"
+  }
+}

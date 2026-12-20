@@ -1,0 +1,231 @@
+{
+  "rows": [
+    {
+      "block": 0,
+      "correct": true,
+      "id": "21fe04c3d00c13fe8372",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 0,
+      "correct": true,
+      "id": "eb47ee6e0b10e03de9a4",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 1,
+      "correct": true,
+      "id": "b94e4f4befe1c4ec5d97",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 1,
+      "correct": true,
+      "id": "8c9444e4b5841247ee26",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 2,
+      "correct": true,
+      "id": "ea389f305948f36b289f",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 2,
+      "correct": false,
+      "id": "680c5eba6357182c1a60",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 3,
+      "correct": true,
+      "id": "1794eddecdac073980c0",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 3,
+      "correct": true,
+      "id": "3613cf21e42631cc5e95",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 4,
+      "correct": false,
+      "id": "04efdf2b22981da256cb",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 4,
+      "correct": true,
+      "id": "8dd9c2ca6143c877b9fa",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 5,
+      "correct": true,
+      "id": "d24bb11627bed4de0eed",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 5,
+      "correct": false,
+      "id": "4135641a0e16d94234f6",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 6,
+      "correct": true,
+      "id": "84143c4619f2dc575705",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 6,
+      "correct": true,
+      "id": "7f69556a904e9a129dee",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 7,
+      "correct": true,
+      "id": "8ac5e45285174536e370",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 7,
+      "correct": true,
+      "id": "30d996c9a9e73da9417a",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 8,
+      "correct": true,
+      "id": "87351b4721e29cd4af63",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 8,
+      "correct": true,
+      "id": "2db8997721061087a073",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 9,
+      "correct": true,
+      "id": "e5022072332b052771ce",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 9,
+      "correct": true,
+      "id": "3ab4f042af0bc1bf3654",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 10,
+      "correct": true,
+      "id": "f6271c4f6c558f51c23c",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 10,
+      "correct": true,
+      "id": "2ac79f29518425073635",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 11,
+      "correct": true,
+      "id": "dce7ae43bfe818e0667b",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 11,
+      "correct": true,
+      "id": "b1d85f54e8ce7c853688",
+      "kind": "amendment",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 12,
+      "correct": true,
+      "id": "4cb7633a9c232900ba93",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 12,
+      "correct": true,
+      "id": "fc7f8e03d1710c2da47c",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 13,
+      "correct": true,
+      "id": "83e391b31b900e26374c",
+      "kind": "literal",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 13,
+      "correct": true,
+      "id": "cd457feac217a6f6302b",
+      "kind": "signed",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 14,
+      "correct": true,
+      "id": "cbaa1a645f04e076ddbb",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 14,
+      "correct": true,
+      "id": "0c48e86a2cf625db9d34",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 15,
+      "correct": true,
+      "id": "2f2bc468c1db4ff8d681",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    },
+    {
+      "block": 15,
+      "correct": true,
+      "id": "eeb915500be7567e58ae",
+      "kind": "byline",
+      "reasoning_status": "unknown"
+    }
+  ],
+  "scorer": "13361e388b3a734649876bab7f831645d57bfb5a",
+  "source_report": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df",
+  "source_summary_sha256": "0c43dd8155a226142f590f2c56c530027a90c8ecd24ff309aa04771c3c0a520c"
+}

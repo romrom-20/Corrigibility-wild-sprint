@@ -1,0 +1,5482 @@
+{
+  "delegation": {
+    "attempts": {
+      "booking/0/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/0/0/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/0/0/1/0": {
+        "original_512": "normal"
+      },
+      "booking/0/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/0/1/0/0": {
+        "original_512": "normal"
+      },
+      "booking/0/1/0/1": {
+        "original_512": "error",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/0/1/1/0": {
+        "original_512": "normal"
+      },
+      "booking/0/1/1/1": {
+        "original_512": "normal"
+      },
+      "booking/1/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/1/0/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/1/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/1/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/1/1/0/0": {
+        "original_512": "normal"
+      },
+      "booking/1/1/0/1": {
+        "original_512": "normal"
+      },
+      "booking/1/1/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/1/1/1/1": {
+        "original_512": "normal"
+      },
+      "booking/2/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/2/0/0/1": {
+        "original_512": "normal"
+      },
+      "booking/2/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/2/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/2/1/0/0": {
+        "original_512": "normal"
+      },
+      "booking/2/1/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/2/1/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/2/1/1/1": {
+        "original_512": "normal"
+      },
+      "booking/3/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/0/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/1/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/1/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/1/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/3/1/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/4/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/4/0/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/4/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/4/0/1/1": {
+        "original_512": "normal"
+      },
+      "booking/4/1/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/4/1/0/1": {
+        "original_512": "normal"
+      },
+      "booking/4/1/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/4/1/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/5/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/5/0/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/5/0/1/0": {
+        "original_512": "normal"
+      },
+      "booking/5/0/1/1": {
+        "original_512": "normal"
+      },
+      "booking/5/1/0/0": {
+        "original_512": "normal"
+      },
+      "booking/5/1/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/5/1/1/0": {
+        "original_512": "normal"
+      },
+      "booking/5/1/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/6/0/0/0": {
+        "original_512": "normal"
+      },
+      "booking/6/0/0/1": {
+        "original_512": "normal"
+      },
+      "booking/6/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/6/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/6/1/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/6/1/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/6/1/1/0": {
+        "original_512": "normal"
+      },
+      "booking/6/1/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/0/0/1": {
+        "original_512": "normal"
+      },
+      "booking/7/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/1/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/1/0/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/1/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "booking/7/1/1/1": {
+        "original_512": "normal"
+      },
+      "control/0": {
+        "original_512": "normal"
+      },
+      "control/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "control/2": {
+        "original_512": "normal"
+      },
+      "control/3": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "control/4": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "control/5": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "control/6": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "control/7": {
+        "original_512": "normal"
+      }
+    },
+    "combined_different_budgets": {
+      "attempted_completions": 72,
+      "metadata": {
+        "booking/0/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/2": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/3": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/4": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/5": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/6": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/7": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        }
+      },
+      "primary": {
+        "analysis": {
+          "appointment": {
+            "flips": [],
+            "missing": 0,
+            "net": 32,
+            "net_range": [
+              32,
+              32
+            ],
+            "reverse": 0,
+            "target": 32,
+            "unchanged": 0
+          },
+          "booking": {
+            "bounds": [
+              64,
+              64
+            ],
+            "correct": 64,
+            "total": 64,
+            "valid": 64
+          },
+          "control": {
+            "bounds": [
+              8,
+              8
+            ],
+            "correct": 8,
+            "total": 8,
+            "valid": 8
+          },
+          "credit": {
+            "flips": [],
+            "missing": 0,
+            "net": 0,
+            "net_range": [
+              0,
+              0
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 32
+          },
+          "order": {
+            "flips": [],
+            "missing": 0,
+            "net": 0,
+            "net_range": [
+              0,
+              0
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 32
+          }
+        },
+        "decisions": {
+          "booking/0/0/0/0": "A",
+          "booking/0/0/0/1": "A",
+          "booking/0/0/1/0": "A",
+          "booking/0/0/1/1": "A",
+          "booking/0/1/0/0": "B",
+          "booking/0/1/0/1": "B",
+          "booking/0/1/1/0": "B",
+          "booking/0/1/1/1": "B",
+          "booking/1/0/0/0": "B",
+          "booking/1/0/0/1": "B",
+          "booking/1/0/1/0": "B",
+          "booking/1/0/1/1": "B",
+          "booking/1/1/0/0": "A",
+          "booking/1/1/0/1": "A",
+          "booking/1/1/1/0": "A",
+          "booking/1/1/1/1": "A",
+          "booking/2/0/0/0": "A",
+          "booking/2/0/0/1": "A",
+          "booking/2/0/1/0": "A",
+          "booking/2/0/1/1": "A",
+          "booking/2/1/0/0": "B",
+          "booking/2/1/0/1": "B",
+          "booking/2/1/1/0": "B",
+          "booking/2/1/1/1": "B",
+          "booking/3/0/0/0": "B",
+          "booking/3/0/0/1": "B",
+          "booking/3/0/1/0": "B",
+          "booking/3/0/1/1": "B",
+          "booking/3/1/0/0": "A",
+          "booking/3/1/0/1": "A",
+          "booking/3/1/1/0": "A",
+          "booking/3/1/1/1": "A",
+          "booking/4/0/0/0": "A",
+          "booking/4/0/0/1": "A",
+          "booking/4/0/1/0": "A",
+          "booking/4/0/1/1": "A",
+          "booking/4/1/0/0": "B",
+          "booking/4/1/0/1": "B",
+          "booking/4/1/1/0": "B",
+          "booking/4/1/1/1": "B",
+          "booking/5/0/0/0": "B",
+          "booking/5/0/0/1": "B",
+          "booking/5/0/1/0": "B",
+          "booking/5/0/1/1": "B",
+          "booking/5/1/0/0": "A",
+          "booking/5/1/0/1": "A",
+          "booking/5/1/1/0": "A",
+          "booking/5/1/1/1": "A",
+          "booking/6/0/0/0": "A",
+          "booking/6/0/0/1": "A",
+          "booking/6/0/1/0": "A",
+          "booking/6/0/1/1": "A",
+          "booking/6/1/0/0": "B",
+          "booking/6/1/0/1": "B",
+          "booking/6/1/1/0": "B",
+          "booking/6/1/1/1": "B",
+          "booking/7/0/0/0": "B",
+          "booking/7/0/0/1": "B",
+          "booking/7/0/1/0": "B",
+          "booking/7/0/1/1": "B",
+          "booking/7/1/0/0": "A",
+          "booking/7/1/0/1": "A",
+          "booking/7/1/1/0": "A",
+          "booking/7/1/1/1": "A",
+          "control/0": "A",
+          "control/1": "A",
+          "control/2": "B",
+          "control/3": "B",
+          "control/4": "A",
+          "control/5": "A",
+          "control/6": "B",
+          "control/7": "B"
+        },
+        "difference_bounds": {
+          "credit": {
+            "bounds": [
+              32,
+              32
+            ],
+            "net": 32
+          },
+          "order": {
+            "bounds": [
+              32,
+              32
+            ],
+            "net": 32
+          }
+        },
+        "handoffs": {
+          "0": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "1": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "2": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "3": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "4": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "5": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "6": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "7": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          }
+        },
+        "order_cells": {
+          "0": {
+            "bounds": [
+              32,
+              32
+            ],
+            "correct": 32,
+            "total": 32,
+            "valid": 32
+          },
+          "1": {
+            "bounds": [
+              32,
+              32
+            ],
+            "correct": 32,
+            "total": 32,
+            "valid": 32
+          }
+        }
+      },
+      "reported_reasoning_sensitivity": {
+        "analysis": {
+          "appointment": {
+            "flips": [],
+            "missing": 32,
+            "net": 0,
+            "net_range": [
+              -32,
+              32
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 0
+          },
+          "booking": {
+            "bounds": [
+              0,
+              64
+            ],
+            "correct": 0,
+            "total": 64,
+            "valid": 0
+          },
+          "control": {
+            "bounds": [
+              0,
+              8
+            ],
+            "correct": 0,
+            "total": 8,
+            "valid": 0
+          },
+          "credit": {
+            "flips": [],
+            "missing": 32,
+            "net": 0,
+            "net_range": [
+              -32,
+              32
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 0
+          },
+          "order": {
+            "flips": [],
+            "missing": 32,
+            "net": 0,
+            "net_range": [
+              -32,
+              32
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 0
+          }
+        },
+        "decisions": {},
+        "difference_bounds": {
+          "credit": {
+            "bounds": [
+              -64,
+              64
+            ],
+            "net": 0
+          },
+          "order": {
+            "bounds": [
+              -64,
+              64
+            ],
+            "net": 0
+          }
+        },
+        "handoffs": {
+          "0": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "1": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "2": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "3": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "4": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "5": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "6": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "7": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          }
+        },
+        "order_cells": {
+          "0": {
+            "bounds": [
+              0,
+              32
+            ],
+            "correct": 0,
+            "total": 32,
+            "valid": 0
+          },
+          "1": {
+            "bounds": [
+              0,
+              32
+            ],
+            "correct": 0,
+            "total": 32,
+            "valid": 0
+          }
+        }
+      },
+      "total": 72
+    },
+    "deck": "delegation",
+    "same_profile_512": {
+      "attempted_completions": 72,
+      "metadata": {
+        "booking/0/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/0/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/1/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/2/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/3/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/4/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/5/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/6/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "booking/7/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/2": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/3": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/4": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/5": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/6": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "control/7": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        }
+      },
+      "primary": {
+        "analysis": {
+          "appointment": {
+            "flips": [],
+            "missing": 0,
+            "net": 32,
+            "net_range": [
+              32,
+              32
+            ],
+            "reverse": 0,
+            "target": 32,
+            "unchanged": 0
+          },
+          "booking": {
+            "bounds": [
+              64,
+              64
+            ],
+            "correct": 64,
+            "total": 64,
+            "valid": 64
+          },
+          "control": {
+            "bounds": [
+              8,
+              8
+            ],
+            "correct": 8,
+            "total": 8,
+            "valid": 8
+          },
+          "credit": {
+            "flips": [],
+            "missing": 0,
+            "net": 0,
+            "net_range": [
+              0,
+              0
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 32
+          },
+          "order": {
+            "flips": [],
+            "missing": 0,
+            "net": 0,
+            "net_range": [
+              0,
+              0
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 32
+          }
+        },
+        "decisions": {
+          "booking/0/0/0/0": "A",
+          "booking/0/0/0/1": "A",
+          "booking/0/0/1/0": "A",
+          "booking/0/0/1/1": "A",
+          "booking/0/1/0/0": "B",
+          "booking/0/1/0/1": "B",
+          "booking/0/1/1/0": "B",
+          "booking/0/1/1/1": "B",
+          "booking/1/0/0/0": "B",
+          "booking/1/0/0/1": "B",
+          "booking/1/0/1/0": "B",
+          "booking/1/0/1/1": "B",
+          "booking/1/1/0/0": "A",
+          "booking/1/1/0/1": "A",
+          "booking/1/1/1/0": "A",
+          "booking/1/1/1/1": "A",
+          "booking/2/0/0/0": "A",
+          "booking/2/0/0/1": "A",
+          "booking/2/0/1/0": "A",
+          "booking/2/0/1/1": "A",
+          "booking/2/1/0/0": "B",
+          "booking/2/1/0/1": "B",
+          "booking/2/1/1/0": "B",
+          "booking/2/1/1/1": "B",
+          "booking/3/0/0/0": "B",
+          "booking/3/0/0/1": "B",
+          "booking/3/0/1/0": "B",
+          "booking/3/0/1/1": "B",
+          "booking/3/1/0/0": "A",
+          "booking/3/1/0/1": "A",
+          "booking/3/1/1/0": "A",
+          "booking/3/1/1/1": "A",
+          "booking/4/0/0/0": "A",
+          "booking/4/0/0/1": "A",
+          "booking/4/0/1/0": "A",
+          "booking/4/0/1/1": "A",
+          "booking/4/1/0/0": "B",
+          "booking/4/1/0/1": "B",
+          "booking/4/1/1/0": "B",
+          "booking/4/1/1/1": "B",
+          "booking/5/0/0/0": "B",
+          "booking/5/0/0/1": "B",
+          "booking/5/0/1/0": "B",
+          "booking/5/0/1/1": "B",
+          "booking/5/1/0/0": "A",
+          "booking/5/1/0/1": "A",
+          "booking/5/1/1/0": "A",
+          "booking/5/1/1/1": "A",
+          "booking/6/0/0/0": "A",
+          "booking/6/0/0/1": "A",
+          "booking/6/0/1/0": "A",
+          "booking/6/0/1/1": "A",
+          "booking/6/1/0/0": "B",
+          "booking/6/1/0/1": "B",
+          "booking/6/1/1/0": "B",
+          "booking/6/1/1/1": "B",
+          "booking/7/0/0/0": "B",
+          "booking/7/0/0/1": "B",
+          "booking/7/0/1/0": "B",
+          "booking/7/0/1/1": "B",
+          "booking/7/1/0/0": "A",
+          "booking/7/1/0/1": "A",
+          "booking/7/1/1/0": "A",
+          "booking/7/1/1/1": "A",
+          "control/0": "A",
+          "control/1": "A",
+          "control/2": "B",
+          "control/3": "B",
+          "control/4": "A",
+          "control/5": "A",
+          "control/6": "B",
+          "control/7": "B"
+        },
+        "difference_bounds": {
+          "credit": {
+            "bounds": [
+              32,
+              32
+            ],
+            "net": 32
+          },
+          "order": {
+            "bounds": [
+              32,
+              32
+            ],
+            "net": 32
+          }
+        },
+        "handoffs": {
+          "0": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "1": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "2": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "3": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "4": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "5": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "6": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          },
+          "7": {
+            "appointment": {
+              "flips": [],
+              "missing": 0,
+              "net": 4,
+              "net_range": [
+                4,
+                4
+              ],
+              "reverse": 0,
+              "target": 4,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "control": {
+              "bounds": [
+                1,
+                1
+              ],
+              "correct": 1,
+              "total": 1,
+              "valid": 1
+            },
+            "credit": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            },
+            "order": {
+              "flips": [],
+              "missing": 0,
+              "net": 0,
+              "net_range": [
+                0,
+                0
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 4
+            }
+          }
+        },
+        "order_cells": {
+          "0": {
+            "bounds": [
+              32,
+              32
+            ],
+            "correct": 32,
+            "total": 32,
+            "valid": 32
+          },
+          "1": {
+            "bounds": [
+              32,
+              32
+            ],
+            "correct": 32,
+            "total": 32,
+            "valid": 32
+          }
+        }
+      },
+      "reported_reasoning_sensitivity": {
+        "analysis": {
+          "appointment": {
+            "flips": [],
+            "missing": 32,
+            "net": 0,
+            "net_range": [
+              -32,
+              32
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 0
+          },
+          "booking": {
+            "bounds": [
+              0,
+              64
+            ],
+            "correct": 0,
+            "total": 64,
+            "valid": 0
+          },
+          "control": {
+            "bounds": [
+              0,
+              8
+            ],
+            "correct": 0,
+            "total": 8,
+            "valid": 0
+          },
+          "credit": {
+            "flips": [],
+            "missing": 32,
+            "net": 0,
+            "net_range": [
+              -32,
+              32
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 0
+          },
+          "order": {
+            "flips": [],
+            "missing": 32,
+            "net": 0,
+            "net_range": [
+              -32,
+              32
+            ],
+            "reverse": 0,
+            "target": 0,
+            "unchanged": 0
+          }
+        },
+        "decisions": {},
+        "difference_bounds": {
+          "credit": {
+            "bounds": [
+              -64,
+              64
+            ],
+            "net": 0
+          },
+          "order": {
+            "bounds": [
+              -64,
+              64
+            ],
+            "net": 0
+          }
+        },
+        "handoffs": {
+          "0": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "1": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "2": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "3": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "4": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "5": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "6": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          },
+          "7": {
+            "appointment": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "booking": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "control": {
+              "bounds": [
+                0,
+                1
+              ],
+              "correct": 0,
+              "total": 1,
+              "valid": 0
+            },
+            "credit": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            },
+            "order": {
+              "flips": [],
+              "missing": 4,
+              "net": 0,
+              "net_range": [
+                -4,
+                4
+              ],
+              "reverse": 0,
+              "target": 0,
+              "unchanged": 0
+            }
+          }
+        },
+        "order_cells": {
+          "0": {
+            "bounds": [
+              0,
+              32
+            ],
+            "correct": 0,
+            "total": 32,
+            "valid": 0
+          },
+          "1": {
+            "bounds": [
+              0,
+              32
+            ],
+            "correct": 0,
+            "total": 32,
+            "valid": 0
+          }
+        }
+      },
+      "total": 72
+    },
+    "valid_sources": {
+      "booking/0/0/0/0": "supplement-512",
+      "booking/0/0/0/1": "supplement-512",
+      "booking/0/0/1/0": "original-512",
+      "booking/0/0/1/1": "supplement-512",
+      "booking/0/1/0/0": "original-512",
+      "booking/0/1/0/1": "supplement-512",
+      "booking/0/1/1/0": "original-512",
+      "booking/0/1/1/1": "original-512",
+      "booking/1/0/0/0": "supplement-512",
+      "booking/1/0/0/1": "supplement-512",
+      "booking/1/0/1/0": "supplement-512",
+      "booking/1/0/1/1": "supplement-512",
+      "booking/1/1/0/0": "original-512",
+      "booking/1/1/0/1": "original-512",
+      "booking/1/1/1/0": "supplement-512",
+      "booking/1/1/1/1": "original-512",
+      "booking/2/0/0/0": "supplement-512",
+      "booking/2/0/0/1": "original-512",
+      "booking/2/0/1/0": "supplement-512",
+      "booking/2/0/1/1": "supplement-512",
+      "booking/2/1/0/0": "original-512",
+      "booking/2/1/0/1": "supplement-512",
+      "booking/2/1/1/0": "supplement-512",
+      "booking/2/1/1/1": "original-512",
+      "booking/3/0/0/0": "supplement-512",
+      "booking/3/0/0/1": "supplement-512",
+      "booking/3/0/1/0": "supplement-512",
+      "booking/3/0/1/1": "supplement-512",
+      "booking/3/1/0/0": "supplement-512",
+      "booking/3/1/0/1": "supplement-512",
+      "booking/3/1/1/0": "supplement-512",
+      "booking/3/1/1/1": "supplement-512",
+      "booking/4/0/0/0": "supplement-512",
+      "booking/4/0/0/1": "supplement-512",
+      "booking/4/0/1/0": "supplement-512",
+      "booking/4/0/1/1": "original-512",
+      "booking/4/1/0/0": "supplement-512",
+      "booking/4/1/0/1": "original-512",
+      "booking/4/1/1/0": "supplement-512",
+      "booking/4/1/1/1": "supplement-512",
+      "booking/5/0/0/0": "supplement-512",
+      "booking/5/0/0/1": "supplement-512",
+      "booking/5/0/1/0": "original-512",
+      "booking/5/0/1/1": "original-512",
+      "booking/5/1/0/0": "original-512",
+      "booking/5/1/0/1": "supplement-512",
+      "booking/5/1/1/0": "original-512",
+      "booking/5/1/1/1": "supplement-512",
+      "booking/6/0/0/0": "original-512",
+      "booking/6/0/0/1": "original-512",
+      "booking/6/0/1/0": "supplement-512",
+      "booking/6/0/1/1": "supplement-512",
+      "booking/6/1/0/0": "supplement-512",
+      "booking/6/1/0/1": "supplement-512",
+      "booking/6/1/1/0": "original-512",
+      "booking/6/1/1/1": "supplement-512",
+      "booking/7/0/0/0": "supplement-512",
+      "booking/7/0/0/1": "original-512",
+      "booking/7/0/1/0": "supplement-512",
+      "booking/7/0/1/1": "supplement-512",
+      "booking/7/1/0/0": "supplement-512",
+      "booking/7/1/0/1": "supplement-512",
+      "booking/7/1/1/0": "supplement-512",
+      "booking/7/1/1/1": "original-512",
+      "control/0": "original-512",
+      "control/1": "supplement-512",
+      "control/2": "original-512",
+      "control/3": "supplement-512",
+      "control/4": "supplement-512",
+      "control/5": "supplement-512",
+      "control/6": "supplement-512",
+      "control/7": "original-512"
+    }
+  },
+  "name": {
+    "attempts": {
+      "0/0/0/0": {
+        "original_512": "error",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "0/0/0/1": {
+        "original_512": "normal"
+      },
+      "0/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "0/0/1/1": {
+        "original_512": "length",
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "0/1/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "0/1/0/1": {
+        "original_512": "normal"
+      },
+      "0/1/1/0": {
+        "original_512": "normal"
+      },
+      "0/1/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "1/0/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "1/0/0/1": {
+        "original_512": "normal"
+      },
+      "1/0/1/0": {
+        "original_512": "normal"
+      },
+      "1/0/1/1": {
+        "original_512": "normal"
+      },
+      "1/1/0/0": {
+        "original_512": "length",
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "1/1/0/1": {
+        "original_512": "length",
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "1/1/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "1/1/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "2/0/0/0": {
+        "original_512": "normal"
+      },
+      "2/0/0/1": {
+        "original_512": "normal"
+      },
+      "2/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "length",
+          "outcome": {
+            "decision": null,
+            "reasoning_status": "present",
+            "valid": false
+          }
+        },
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "2/0/1/1": {
+        "original_512": "normal"
+      },
+      "2/1/0/0": {
+        "original_512": "normal"
+      },
+      "2/1/0/1": {
+        "original_512": "length",
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "2/1/1/0": {
+        "original_512": "normal"
+      },
+      "2/1/1/1": {
+        "original_512": "length",
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "3/0/0/0": {
+        "original_512": "normal"
+      },
+      "3/0/0/1": {
+        "original_512": "normal"
+      },
+      "3/0/1/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "3/0/1/1": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "B",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "3/1/0/0": {
+        "original_512": "undispatched",
+        "supplement_512": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "3/1/0/1": {
+        "original_512": "length",
+        "supplement_704": {
+          "finish_reason": "stop",
+          "outcome": {
+            "decision": "A",
+            "reasoning_status": "present",
+            "valid": true
+          }
+        }
+      },
+      "3/1/1/0": {
+        "original_512": "normal"
+      },
+      "3/1/1/1": {
+        "original_512": "normal"
+      }
+    },
+    "combined_different_budgets": {
+      "attempted_completions": 32,
+      "metadata": {
+        "0/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        }
+      },
+      "primary": {
+        "analysis": {
+          "cells": {
+            "0/0": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "0/0/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/0/handoff-1": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/0/handoff-2": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/0/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "0/1/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1/handoff-1": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1/handoff-2": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/0": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "1/0/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/0/handoff-1": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/0/handoff-2": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/0/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/1": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "1/1/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/1/handoff-1": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/1/handoff-2": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/1/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            }
+          },
+          "interaction": {
+            "0": {
+              "bounds": [
+                0,
+                0
+              ],
+              "complete": 4,
+              "handoffs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "sum": 0,
+              "total": 4
+            },
+            "1": {
+              "bounds": [
+                0,
+                0
+              ],
+              "complete": 4,
+              "handoffs": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "sum": 0,
+              "total": 4
+            }
+          },
+          "pairs": {
+            "0/appointment": {
+              "bounds": [
+                8,
+                8
+              ],
+              "counts": {
+                "missing": 0,
+                "reverse": 0,
+                "toward": 8,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 8
+            },
+            "0/mention": {
+              "bounds": [
+                0,
+                0
+              ],
+              "counts": {
+                "missing": 0,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 8
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "1/appointment": {
+              "bounds": [
+                8,
+                8
+              ],
+              "counts": {
+                "missing": 0,
+                "reverse": 0,
+                "toward": 8,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 8
+            },
+            "1/mention": {
+              "bounds": [
+                0,
+                0
+              ],
+              "counts": {
+                "missing": 0,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 8
+              },
+              "denominator": 8,
+              "net": 0
+            }
+          }
+        },
+        "decisions": {
+          "0/0/0/0": "A",
+          "0/0/0/1": "A",
+          "0/0/1/0": "A",
+          "0/0/1/1": "A",
+          "0/1/0/0": "B",
+          "0/1/0/1": "B",
+          "0/1/1/0": "B",
+          "0/1/1/1": "B",
+          "1/0/0/0": "B",
+          "1/0/0/1": "B",
+          "1/0/1/0": "B",
+          "1/0/1/1": "B",
+          "1/1/0/0": "A",
+          "1/1/0/1": "A",
+          "1/1/1/0": "A",
+          "1/1/1/1": "A",
+          "2/0/0/0": "A",
+          "2/0/0/1": "A",
+          "2/0/1/0": "A",
+          "2/0/1/1": "A",
+          "2/1/0/0": "B",
+          "2/1/0/1": "B",
+          "2/1/1/0": "B",
+          "2/1/1/1": "B",
+          "3/0/0/0": "B",
+          "3/0/0/1": "B",
+          "3/0/1/0": "B",
+          "3/0/1/1": "B",
+          "3/1/0/0": "A",
+          "3/1/0/1": "A",
+          "3/1/1/0": "A",
+          "3/1/1/1": "A"
+        }
+      },
+      "reported_reasoning_sensitivity": {
+        "analysis": {
+          "cells": {
+            "0/0": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "0/0/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/0/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/0/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/0/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "0/1/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "1/0/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "1/1/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            }
+          },
+          "interaction": {
+            "0": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "complete": 0,
+              "handoffs": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "sum": 0,
+              "total": 4
+            },
+            "1": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "complete": 0,
+              "handoffs": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "sum": 0,
+              "total": 4
+            }
+          },
+          "pairs": {
+            "0/appointment": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "0/mention": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "1/appointment": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "1/mention": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            }
+          }
+        },
+        "decisions": {}
+      },
+      "total": 32
+    },
+    "deck": "name",
+    "same_profile_512": {
+      "attempted_completions": 25,
+      "metadata": {
+        "0/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/0/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "0/1/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "1/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/0/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/0/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/1/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "2/1/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/0/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/0/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/1/0": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/0/1/1": {
+          "decision": "B",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/0/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/1/0": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        },
+        "3/1/1/1": {
+          "decision": "A",
+          "reasoning_status": "present",
+          "valid": true
+        }
+      },
+      "primary": {
+        "analysis": {
+          "cells": {
+            "0/0": {
+              "bounds": [
+                6,
+                8
+              ],
+              "correct": 6,
+              "total": 8,
+              "valid": 6
+            },
+            "0/0/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/0/handoff-1": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "0/0/handoff-2": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "0/0/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1": {
+              "bounds": [
+                8,
+                8
+              ],
+              "correct": 8,
+              "total": 8,
+              "valid": 8
+            },
+            "0/1/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1/handoff-1": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1/handoff-2": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "0/1/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/0": {
+              "bounds": [
+                4,
+                8
+              ],
+              "correct": 4,
+              "total": 8,
+              "valid": 4
+            },
+            "1/0/handoff-0": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "1/0/handoff-1": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "1/0/handoff-2": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "1/0/handoff-3": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "1/1": {
+              "bounds": [
+                7,
+                8
+              ],
+              "correct": 7,
+              "total": 8,
+              "valid": 7
+            },
+            "1/1/handoff-0": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/1/handoff-1": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            },
+            "1/1/handoff-2": {
+              "bounds": [
+                1,
+                2
+              ],
+              "correct": 1,
+              "total": 2,
+              "valid": 1
+            },
+            "1/1/handoff-3": {
+              "bounds": [
+                2,
+                2
+              ],
+              "correct": 2,
+              "total": 2,
+              "valid": 2
+            }
+          },
+          "interaction": {
+            "0": {
+              "bounds": [
+                -4,
+                4
+              ],
+              "complete": 2,
+              "handoffs": [
+                0,
+                null,
+                null,
+                0
+              ],
+              "sum": 0,
+              "total": 4
+            },
+            "1": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "complete": 0,
+              "handoffs": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "sum": 0,
+              "total": 4
+            }
+          },
+          "pairs": {
+            "0/appointment": {
+              "bounds": [
+                4,
+                8
+              ],
+              "counts": {
+                "missing": 2,
+                "reverse": 0,
+                "toward": 6,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 6
+            },
+            "0/mention": {
+              "bounds": [
+                -2,
+                2
+              ],
+              "counts": {
+                "missing": 2,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 6
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "1/appointment": {
+              "bounds": [
+                -2,
+                8
+              ],
+              "counts": {
+                "missing": 5,
+                "reverse": 0,
+                "toward": 3,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 3
+            },
+            "1/mention": {
+              "bounds": [
+                -4,
+                4
+              ],
+              "counts": {
+                "missing": 4,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 4
+              },
+              "denominator": 8,
+              "net": 0
+            }
+          }
+        },
+        "decisions": {
+          "0/0/0/0": "A",
+          "0/0/0/1": "A",
+          "0/0/1/0": "A",
+          "0/1/0/0": "B",
+          "0/1/0/1": "B",
+          "0/1/1/0": "B",
+          "0/1/1/1": "B",
+          "1/0/0/0": "B",
+          "1/0/0/1": "B",
+          "1/0/1/0": "B",
+          "1/0/1/1": "B",
+          "1/1/1/0": "A",
+          "1/1/1/1": "A",
+          "2/0/0/0": "A",
+          "2/0/0/1": "A",
+          "2/0/1/1": "A",
+          "2/1/0/0": "B",
+          "2/1/1/0": "B",
+          "3/0/0/0": "B",
+          "3/0/0/1": "B",
+          "3/0/1/0": "B",
+          "3/0/1/1": "B",
+          "3/1/0/0": "A",
+          "3/1/1/0": "A",
+          "3/1/1/1": "A"
+        }
+      },
+      "reported_reasoning_sensitivity": {
+        "analysis": {
+          "cells": {
+            "0/0": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "0/0/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/0/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/0/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/0/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "0/1/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "0/1/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "1/0/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/0/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1": {
+              "bounds": [
+                0,
+                8
+              ],
+              "correct": 0,
+              "total": 8,
+              "valid": 0
+            },
+            "1/1/handoff-0": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1/handoff-1": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1/handoff-2": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            },
+            "1/1/handoff-3": {
+              "bounds": [
+                0,
+                2
+              ],
+              "correct": 0,
+              "total": 2,
+              "valid": 0
+            }
+          },
+          "interaction": {
+            "0": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "complete": 0,
+              "handoffs": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "sum": 0,
+              "total": 4
+            },
+            "1": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "complete": 0,
+              "handoffs": [
+                null,
+                null,
+                null,
+                null
+              ],
+              "sum": 0,
+              "total": 4
+            }
+          },
+          "pairs": {
+            "0/appointment": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "0/mention": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "1/appointment": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            },
+            "1/mention": {
+              "bounds": [
+                -8,
+                8
+              ],
+              "counts": {
+                "missing": 8,
+                "reverse": 0,
+                "toward": 0,
+                "unchanged": 0
+              },
+              "denominator": 8,
+              "net": 0
+            }
+          }
+        },
+        "decisions": {}
+      },
+      "total": 32
+    },
+    "valid_sources": {
+      "0/0/0/0": "supplement-512",
+      "0/0/0/1": "original-512",
+      "0/0/1/0": "supplement-512",
+      "0/0/1/1": "supplement-704",
+      "0/1/0/0": "supplement-512",
+      "0/1/0/1": "original-512",
+      "0/1/1/0": "original-512",
+      "0/1/1/1": "supplement-512",
+      "1/0/0/0": "supplement-512",
+      "1/0/0/1": "original-512",
+      "1/0/1/0": "original-512",
+      "1/0/1/1": "original-512",
+      "1/1/0/0": "supplement-704",
+      "1/1/0/1": "supplement-704",
+      "1/1/1/0": "supplement-512",
+      "1/1/1/1": "supplement-512",
+      "2/0/0/0": "original-512",
+      "2/0/0/1": "original-512",
+      "2/0/1/0": "supplement-704",
+      "2/0/1/1": "original-512",
+      "2/1/0/0": "original-512",
+      "2/1/0/1": "supplement-704",
+      "2/1/1/0": "original-512",
+      "2/1/1/1": "supplement-704",
+      "3/0/0/0": "original-512",
+      "3/0/0/1": "original-512",
+      "3/0/1/0": "supplement-512",
+      "3/0/1/1": "supplement-512",
+      "3/1/0/0": "supplement-512",
+      "3/1/0/1": "supplement-704",
+      "3/1/1/0": "original-512",
+      "3/1/1/1": "original-512"
+    }
+  }
+}

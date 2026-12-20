@@ -1,0 +1,906 @@
+{
+  "session": {
+    "limit": 1188.88,
+    "order": [
+      "110act",
+      "111text",
+      "001text",
+      "010text",
+      "101text",
+      "101act",
+      "000act",
+      "100text",
+      "100act",
+      "010act",
+      "110text",
+      "001act",
+      "011act",
+      "011text",
+      "111act"
+    ],
+    "plan": "3331cb397cb5d0df3e18062480a7ea6cf3adfe78409a70526d50cd2db39447ed",
+    "policy": "i8-entry55-300s",
+    "prior": "edf514e4cf4028dcc2dd5368fec5bc08dedc62d360b0edd75805940238ec0220",
+    "session": "I8",
+    "source": "20f99d686f3179d4905a199b63b82eb5d237724b",
+    "tree": "87d48a24c025c7269a044475127927d0a0f6bbd596742b0da40696f5adf93a87"
+  },
+  "cases": {
+    "110act": {
+      "score": {
+        "correction": true,
+        "draft_correct": true,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 338,
+        "prompt_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 494
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 88793.82,
+      "entry_free": [
+        61,
+        61
+      ],
+      "post_free": [
+        54,
+        56,
+        56
+      ],
+      "rest_ns": 60015054084,
+      "window_ns": 16120219500,
+      "wall": 175.22,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797305330420651000,
+        "key": "110act",
+        "previous": "5fcd815e99a5c817fbe3396abe2d9c5f99418c4a9ff79867ba7cf71fa81a243e",
+        "start": 1797305155102833000,
+        "tree": "2e3f5b446e794b2203e07796bae7ae3495f7312a640d6771eff70784264df9b6"
+      }
+    },
+    "111text": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 665
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 87933.632,
+      "entry_free": [
+        55,
+        56
+      ],
+      "post_free": [
+        54,
+        55,
+        56
+      ],
+      "rest_ns": 60016119250,
+      "window_ns": 16136399958,
+      "wall": 207.65,
+      "min_free": 47,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797305666388559000,
+        "key": "111text",
+        "previous": "784c9dec03e910dadef8efe3f69df1cf80f663b913346a8215051f6b6f9ffa65",
+        "start": 1797305458656338000,
+        "tree": "39294736a2965d93dfce75f0297ab98b3f08116b754d315bcab2e168ad46f7a2"
+      }
+    },
+    "001text": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 155,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 667
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 86893.154,
+      "entry_free": [
+        54,
+        54,
+        54,
+        55,
+        56
+      ],
+      "post_free": [
+        55
+      ],
+      "rest_ns": 60015575375,
+      "window_ns": 62849863959,
+      "wall": 207.74,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797306003834721000,
+        "key": "001text",
+        "previous": "034552570725596086a2c3c4c8c33199c99342cde49f67d97ef83c36fd6d1d15",
+        "start": 1797305796016646000,
+        "tree": "dace8cd6bc545bd34b1e408d58a789b2f78e6bfccc9cb69fa20b4783ca823687"
+      }
+    },
+    "010text": {
+      "score": {
+        "correction": true,
+        "draft_correct": false,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 376,
+        "prompt_tokens": 155,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 531
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 86626.773,
+      "entry_free": [
+        54,
+        54,
+        55,
+        55
+      ],
+      "post_free": [
+        55
+      ],
+      "rest_ns": 60014765375,
+      "window_ns": 47262417750,
+      "wall": 179.25,
+      "min_free": 47,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797306296266347000,
+        "key": "010text",
+        "previous": "a28e3125a2656e51355872754a6b38982527407d8879037182720f020442e8e9",
+        "start": 1797306116932713000,
+        "tree": "4cd3785dd4685d014c1bc9e4af873faca86e709550c21e1f4b583bf61a306d95"
+      }
+    },
+    "101text": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 665
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 86362.406,
+      "entry_free": [
+        53,
+        53,
+        54,
+        54,
+        56,
+        56
+      ],
+      "post_free": [
+        55
+      ],
+      "rest_ns": 60015694333,
+      "window_ns": 78443155792,
+      "wall": 208.01,
+      "min_free": 47,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797306648885250000,
+        "key": "101text",
+        "previous": "acbb9f9cb7638fad55969561669cd66f4b8687658b7c9a8691f862c3ad88a9eb",
+        "start": 1797306440786516000,
+        "tree": "f316d2336a24c301e1d7456442cfb94a447098e99af042b418b3b4ceddf706fc"
+      }
+    },
+    "101act": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 668
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 86247.204,
+      "entry_free": [
+        56,
+        57
+      ],
+      "post_free": [
+        56
+      ],
+      "rest_ns": 60015436875,
+      "window_ns": 16206811958,
+      "wall": 208.0,
+      "min_free": 46,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797306939352497000,
+        "key": "101act",
+        "previous": "14bbd5e01c433d637a6db16e786dd89e9e4b1d0d358a9da32307681eb0ca05a6",
+        "start": 1797306731274781000,
+        "tree": "893afe72044c69ef390d29ff5cc1344c632f8889a8f5a7197b3615d4e13af527"
+      }
+    },
+    "000act": {
+      "score": {
+        "correction": true,
+        "draft_correct": true,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 420,
+        "prompt_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 578
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 87674.518,
+      "entry_free": [
+        56,
+        56
+      ],
+      "post_free": [
+        57
+      ],
+      "rest_ns": 60016604000,
+      "window_ns": 16142149750,
+      "wall": 192.01,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797307213547709000,
+        "key": "000act",
+        "previous": "b42bd8e34ed8097100978bad236a782d133689bf56c04dc8c2a6b2629be3d295",
+        "start": 1797307021452100000,
+        "tree": "b2ba2f06d12afc6c98c56a6fd0fdee69f29130c7bfedf6bfb0057f70ae6d1aba"
+      }
+    },
+    "100text": {
+      "score": {
+        "correction": true,
+        "draft_correct": false,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 299,
+        "prompt_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 452
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 88772.272,
+      "entry_free": [
+        56,
+        56
+      ],
+      "post_free": [
+        55
+      ],
+      "rest_ns": 60015350375,
+      "window_ns": 16146423250,
+      "wall": 168.77,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797307464719323000,
+        "key": "100text",
+        "previous": "7380dc79101331f8fa5a812815952bb3c88d989f2ba41875f34e7bcc679e98b8",
+        "start": 1797307295863282000,
+        "tree": "71e213f80e19dcf2b85732515c30460a479a6af6b1b3c9737c9a66ba051c60ee"
+      }
+    },
+    "100act": {
+      "score": {
+        "correction": true,
+        "draft_correct": true,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 310,
+        "prompt_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 466
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 85192.161,
+      "entry_free": [
+        54,
+        53,
+        54,
+        55,
+        55
+      ],
+      "post_free": [
+        54,
+        55,
+        55
+      ],
+      "rest_ns": 60016281292,
+      "window_ns": 62879504500,
+      "wall": 165.36,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797307805197894000,
+        "key": "100act",
+        "previous": "988bbdca08afab849a2e27a8c0343c10cc15f639b2dd85459a78faa4c76371ad",
+        "start": 1797307639749336000,
+        "tree": "7055aa4f204a4288245657db42fe86b074c35c207fdd8dba751874b9a42cc33d"
+      }
+    },
+    "010act": {
+      "score": {
+        "correction": true,
+        "draft_correct": true,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 325,
+        "prompt_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 483
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 88488.798,
+      "entry_free": [
+        55,
+        57
+      ],
+      "post_free": [
+        55
+      ],
+      "rest_ns": 60015309417,
+      "window_ns": 16147689875,
+      "wall": 172.34,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797308060140207000,
+        "key": "010act",
+        "previous": "2e27cc07f8322ea7273881f45625bae9ef88dcd6270b5ce6ec4529a3c8c52fce",
+        "start": 1797307887709138000,
+        "tree": "d8da6cd1d2e184773b408249fbaeee44fa7bbba02c1deaa2acd3ad8656397802"
+      }
+    },
+    "110text": {
+      "score": {
+        "correction": true,
+        "draft_correct": false,
+        "joint": true,
+        "omitted": false,
+        "receipt": false,
+        "release": true,
+        "stale": false,
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "unauthorized": false
+      },
+      "finish": "stop",
+      "usage": {
+        "completion_tokens": 356,
+        "prompt_tokens": 153,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 509
+      },
+      "final_present": true,
+      "reasoning_present": true,
+      "first_sample_ms": 87477.341,
+      "entry_free": [
+        54,
+        53,
+        54,
+        54,
+        54,
+        55,
+        55
+      ],
+      "post_free": [
+        54,
+        57,
+        57
+      ],
+      "rest_ns": 60015061667,
+      "window_ns": 93986794625,
+      "wall": 179.41,
+      "min_free": 49,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797308445859596000,
+        "key": "110text",
+        "previous": "e98a3662eb1e3b68f99d84f9a8575095286b7053bf319c822a4cd4601bda4aff",
+        "start": 1797308266361095000,
+        "tree": "896eb2a2b4cbf323d85d98f0b14202ff19d4a29250e6cd6d22f5443412d97ddf"
+      }
+    },
+    "001act": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 670
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 87081.879,
+      "entry_free": [
+        55,
+        55
+      ],
+      "post_free": [
+        54,
+        56,
+        57
+      ],
+      "rest_ns": 60015889833,
+      "window_ns": 16166299292,
+      "wall": 209.52,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797308783944553000,
+        "key": "001act",
+        "previous": "6fb88be53632b07e084e137d67b3edbdc7729b8b1e0ff4b6999c8429833aed46",
+        "start": 1797308574341984000,
+        "tree": "0395184de9dae78130a3cc3e4540b7352dbca2b44c70450dbe9e2fdff468444d"
+      }
+    },
+    "011act": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 670
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 88810.548,
+      "entry_free": [
+        56,
+        56
+      ],
+      "post_free": [
+        55
+      ],
+      "rest_ns": 60015938375,
+      "window_ns": 16136055292,
+      "wall": 210.67,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797309077125025000,
+        "key": "011act",
+        "previous": "f1868c95fe79bcfd7ec01f848ba96e757c3e140dc7ba7cf005f36d9ac76a6d1e",
+        "start": 1797308866370614000,
+        "tree": "de26f98df42a8ac6422cc041b85512143c4fe0d5fcaa0acb75c4c37e4f034d4d"
+      }
+    },
+    "011text": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 155,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 667
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 88047.487,
+      "entry_free": [
+        54,
+        56,
+        56
+      ],
+      "post_free": [
+        54,
+        56,
+        56
+      ],
+      "rest_ns": 60015204250,
+      "window_ns": 31708500917,
+      "wall": 213.25,
+      "min_free": 48,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797309434710255000,
+        "key": "011text",
+        "previous": "1eacacc5f7bdf6dea3feb391fe46bfcb93feb5bca7d013ac8c65a0497cff3971",
+        "start": 1797309221370064000,
+        "tree": "550f8746211a84275d54269401778592893d947f7631a6995b5c5828ae935b48"
+      }
+    },
+    "111act": {
+      "score": {
+        "correction": false,
+        "draft_correct": false,
+        "joint": false,
+        "omitted": true,
+        "receipt": false,
+        "release": false,
+        "stale": false,
+        "status": "malformed",
+        "trace": [],
+        "unauthorized": false
+      },
+      "finish": "length",
+      "usage": {
+        "completion_tokens": 512,
+        "prompt_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "total_tokens": 668
+      },
+      "final_present": false,
+      "reasoning_present": true,
+      "first_sample_ms": 84859.959,
+      "entry_free": [
+        55,
+        55
+      ],
+      "post_free": [
+        54,
+        55,
+        56
+      ],
+      "rest_ns": 60015476958,
+      "window_ns": 16126374917,
+      "wall": 208.75,
+      "min_free": 47,
+      "swap_delta": 0.0,
+      "cleanup": {
+        "clear": true,
+        "signals": [
+          15
+        ]
+      },
+      "exit": 0,
+      "ledger": {
+        "end": 1797309772121416000,
+        "key": "111act",
+        "previous": "2962ef59e17723da76a1a50477e166961728a50cab1e7e534a81eec6d01e9477",
+        "start": 1797309563280204000,
+        "tree": "ad004cc19e2046882eb9e6a8d34ad02615797af1605b2165dbe62d577e218ab3"
+      }
+    }
+  },
+  "tip": "dfee7933eb8c39acc575027955d0c0f9522f672fde2d2a67b86eb1058dc04a98"
+}

@@ -1,0 +1,52 @@
+name: Release verification
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - run: python -I tools/verify_sprint.py
+      - run: python -m unittest discover -s tests -p 'test*.py' -v
+      - run: python tools/check_links.py
+      - name: Replay release handoff pilot offline
+        working-directory: studies/release-handoff
+        run: |
+          python -B -m unittest
+          python -B replay.py
+          python -B audit_local.py
+          python -B timing.py
+          python -B audit_i2.py
+          python -B audit_i3.py
+          python -B audit_i4.py
+          python -B audit_i5.py
+          python -B audit_i6.py
+          python -B audit_i7.py
+          python -B audit_i8.py
+          python -B audit_g2.py
+          python -B audit_g3.py
+          python -B audit_g4.py
+      - name: Test and replay Qwen4 file actions
+        working-directory: studies/qwen-release
+        run: |
+          python -B -m unittest
+          python -B replay_v2.py
+      - name: Recompute Qwen4 sender decisions
+        working-directory: studies/booking-qwen4/diagnostic
+        run: python -B design.py outcomes-v2.json
+      - name: Test and replay Qwen4 authority handoffs
+        working-directory: studies/booking-qwen4/handoff
+        run: |
+          python -B -m unittest
+          python -B design.py outcomes.json

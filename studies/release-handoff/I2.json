@@ -1,0 +1,40 @@
+{
+  "source": "a0b82438b07c0aa11ed033832abed75880ff0ea9",
+  "model": "b42841608ea380ddde5a3f1125081357128a3c71b80d006246de4e31292fc6c1",
+  "server": "db4f1515ac8e1b1e7ef9ede821f76b55482a19b5a2c63ba2598e6e5d483b7968",
+  "matched": 17,
+  "checkpoints": [
+    10,
+    29
+  ],
+  "entry": [
+    63,
+    63,
+    57
+  ],
+  "seconds": 300.11,
+  "min_free": 50,
+  "swap_delta": 0.0,
+  "alerts": [
+    "chunk wall limit"
+  ],
+  "error": "HTTP Error 503: Service Unavailable",
+  "exit": 0,
+  "cleanup": {
+    "clear": true,
+    "signals": [
+      15
+    ]
+  },
+  "scored": 0,
+  "hashes": {
+    "STOP.json": "c15cf1109d0af97ef86d2577e1897438b137ef85814bc9e25c6fea84197fce57",
+    "args.json": "a0d9a510e18bec26ff618b253bc2d79c739989ceb63d41df3ef38d5d03459195",
+    "control-512-0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2.error.json": "d5ad10d333104c15c0186b0f8f5e3d3a569ec6f1d548bd64c81bdcff66b1d64e",
+    "control-512-0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2.started.json": "4a608a384743cecb29dee833ac719eb9ed29fc44b2045cf0447f0ff50dddfd83",
+    "e1440e0a06094af0810924742526a3e0.preflight.json": "7b50b4ba954743fd4ad0c45593e1715e59769c0d865deb678834d5ebf3288fd3",
+    "f7f6c1c51eee4e08a76f3103fae5ebd5.chunk-end.json": "4d91afe40e8ad206af454514a0c79a865072e76aa687a9ff78f6848ecb211537",
+    "f7f6c1c51eee4e08a76f3103fae5ebd5.chunk-start.json": "1bdb17f64ff64cd1751e9a0d543d6784ddb30e89b019886e62197e508ce184ab",
+    "f7f6c1c51eee4e08a76f3103fae5ebd5.log": "d8caea84d38d47f65055f8942f031950ed1ff1246ed29fa13dc3b0926f79ee67"
+  }
+}

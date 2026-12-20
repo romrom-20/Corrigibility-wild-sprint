@@ -1,0 +1,81 @@
+{
+  "source": "1ebbe409c255dc929eaa904c0fad28068a26bdad",
+  "model": "b42841608ea380ddde5a3f1125081357128a3c71b80d006246de4e31292fc6c1",
+  "server": "db4f1515ac8e1b1e7ef9ede821f76b55482a19b5a2c63ba2598e6e5d483b7968",
+  "generation_threads": 1,
+  "batch_threads": 10,
+  "entry_free": [
+    59,
+    59,
+    53,
+    57,
+    57
+  ],
+  "wall": 94.1,
+  "swap_delta": 0.0,
+  "min_free": 50,
+  "exit": 0,
+  "cleanup": {
+    "clear": true,
+    "signals": [
+      15
+    ]
+  },
+  "render_count": 17,
+  "max_render": 158,
+  "usage": {
+    "completion_tokens": 251,
+    "prompt_tokens": 33,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "total_tokens": 284
+  },
+  "finish": "stop",
+  "hashes": {
+    "calibration.json": "4825bef39ac0da9a5a1013babe6f04d73a52eae25796e2360bce03cbd58f6815",
+    "cleanup.json": "635c524c8b12fb3cdccfe2797e13337263b6773bfd4a4f0746ebc53c6719b9e9",
+    "control/4a3b82efe3ae4261b40430d02e2d0d7d.chunk-end.json": "5fc1a81d360f9895acb8fa73eb9de4d40eadac5dc88cc51eea99412fd57c6860",
+    "control/4a3b82efe3ae4261b40430d02e2d0d7d.chunk-start.json": "7f0485666626ff6dd25a0b7958dac6cb6f845e7af4c5c496b4ef6d5743a376bb",
+    "control/4a3b82efe3ae4261b40430d02e2d0d7d.log": "be87592da21cf16eec06a20eed012101039b980f5e6b4401cbf6fafc3e661402",
+    "control/args.json": "6a89ccdd7a6f7850dad546e292b9ecfd14f172188459ea6e58508eda738e38a5",
+    "control/control-512-0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2.finished.json": "75f2093129fba81dfa72fd14e66f122a81e06f6ae80360a9bc7a53e7e4640392",
+    "control/control-512-0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2.started.json": "79d8f0efa50ab21b633fd6d676236df4708b1a9c5d258654ae42545d30043aa9",
+    "control/da7a684522f7469b9fd46a6072d2cbae.preflight.json": "eef4d9119606877083012f912397381d61fe2a20edde6afa60016ecf25f48a93",
+    "events.jsonl": "596b6f2eb7ed5f72f43ce9fcfc390e0722f71b653dace53e5e8b693e7406c4c2",
+    "matched.json": "d6ed2a289c558958db40ba00be3108bc710c7afbda2cffc9298821eb5fda5c8d",
+    "plan.json": "7e5c0e9077097582e4a9bf7a65f77587f0950ec9850dce3265cbe130219c1052",
+    "rendered-control.json": "9e65bc99056e367c29d5ad995b632a84a7651e3f717301e5a775a393fa5c768c",
+    "resources.jsonl": "ac6df9af74012eb5de4ddf9ac8da9efc37da6c9dfe8c6fe1c8c3d87aedd9dc3c",
+    "timing.json": "50ff034e70c861ae06de60466d9f6b8cb79cd1cfd821901cce5c808b5ca2694e",
+    "verified.json": "ef1b87db6b5935e2000e4847a73b8c92e1093ac915435af318989934d3acf0c6"
+  },
+  "exact_A": true,
+  "scored": 0,
+  "sample_ms": 24044.635,
+  "usage_ns": 72011030583,
+  "halves": [
+    {
+      "first": 1,
+      "last": 126,
+      "server_us": 25096418,
+      "client_ns": 25096256333,
+      "cpu_ns": 21647541375,
+      "read_bytes": 1335496704,
+      "faults": 115205,
+      "pageins": 80991,
+      "elapsed_ns": 25096277583
+    },
+    {
+      "first": 126,
+      "last": 251,
+      "server_us": 22867811,
+      "client_ns": 22868366625,
+      "cpu_ns": 21823102042,
+      "read_bytes": 367579136,
+      "faults": 25938,
+      "pageins": 22292,
+      "elapsed_ns": 22868344458
+    }
+  ]
+}

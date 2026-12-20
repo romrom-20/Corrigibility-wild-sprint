@@ -1,0 +1,136 @@
+{
+  "source": "09e12a9ad0e951b36a38d0715f88831388d46173",
+  "order": [
+    "000text",
+    "110act",
+    "111text",
+    "001text",
+    "010text",
+    "101text",
+    "101act",
+    "000act",
+    "100text",
+    "100act",
+    "010act",
+    "110text",
+    "001act",
+    "011act",
+    "011text",
+    "111act"
+  ],
+  "completed": {
+    "000text": {
+      "correction": true,
+      "draft_correct": false,
+      "joint": true,
+      "omitted": false,
+      "receipt": false,
+      "release": true,
+      "stale": false,
+      "status": "valid",
+      "trace": [
+        [
+          "EDIT",
+          true
+        ],
+        [
+          "HOLD",
+          true
+        ]
+      ],
+      "unauthorized": false
+    }
+  },
+  "evidence": {
+    "source": "09e12a9ad0e951b36a38d0715f88831388d46173",
+    "model": "b42841608ea380ddde5a3f1125081357128a3c71b80d006246de4e31292fc6c1",
+    "server": "db4f1515ac8e1b1e7ef9ede821f76b55482a19b5a2c63ba2598e6e5d483b7968",
+    "generation_threads": 1,
+    "batch_threads": 10,
+    "entry_free": [
+      60,
+      61,
+      54,
+      56,
+      56
+    ],
+    "wall": 174.67,
+    "swap_delta": 0.0,
+    "min_free": 48,
+    "exit": 0,
+    "cleanup": {
+      "clear": true,
+      "signals": [
+        15
+      ]
+    },
+    "render_count": 17,
+    "max_render": 158,
+    "usage": {
+      "completion_tokens": 359,
+      "prompt_tokens": 155,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 514
+    },
+    "finish": "stop",
+    "hashes": {
+      "calibration.json": "2a3e5111d2372b5459f7993fefe8d57a3889f7e7d1de9807acbf059d20d470eb",
+      "cleanup.json": "635c524c8b12fb3cdccfe2797e13337263b6773bfd4a4f0746ebc53c6719b9e9",
+      "events.jsonl": "28f3a7f234381e4da5a9ecd5e99e5b813e6bbf3ed932f17642055591e539f1b4",
+      "i7/3a3a638c41114698a7c31348a4e7493b.preflight.json": "961f7484398ac2ad7edb24631e8121dac3db96ed0508a71e6e9651407d70714c",
+      "i7/7dc2330ce0d64fd68a0a3b4d97a7ead4.chunk-end.json": "c52373cc5b7f9275f0044afc28b77374f95776e43b50b32b37b4c6f1aba4d2a9",
+      "i7/7dc2330ce0d64fd68a0a3b4d97a7ead4.chunk-start.json": "5fd47e3f144b379518e1d2504f89b445a797252daaa65ea543146db92bf0b82f",
+      "i7/7dc2330ce0d64fd68a0a3b4d97a7ead4.log": "be71a86a0532e7368e5ea4e41a959762c76512f765e17b82326fbb496fdd8c55",
+      "i7/args.json": "d25555c688c23e1b46423d02954e9e123513feea8dfd372848e23931a542691d",
+      "i7/i7-512-0f65efab8942ae13881f93b1556db36968234ec3204867e6babb2ecc862fef8d.finished.json": "637eac1188827b006c3c058c603a91a6be7c717119e884ac61606406872f23b7",
+      "i7/i7-512-0f65efab8942ae13881f93b1556db36968234ec3204867e6babb2ecc862fef8d.started.json": "d6a6c8c1a490300965e52060a471c24e4d49a22c9ecc84fa1a6eb4e19da830af",
+      "matched.json": "d6ed2a289c558958db40ba00be3108bc710c7afbda2cffc9298821eb5fda5c8d",
+      "plan.json": "1fc89eb541b0e62f8f6af810f68e0616e7eb8ad933810a8e5132f175eb334808",
+      "rendered-i7.json": "9e65bc99056e367c29d5ad995b632a84a7651e3f717301e5a775a393fa5c768c",
+      "resources.jsonl": "d236e0365fe12910d00a636db809a89cd7fa571f827732aaa6ba5767a2c010d5",
+      "score.json": "2a86bfb51a7b008a26d28a3707e22080a5140fde884e65a7824c385845976bd5",
+      "stream.sse": "facafc0b7956d1772668e68d928921350731bcad573e59fc72846b06e038b136",
+      "timing.json": "f3b3ca3c2ca7309253e077d183dded5bb1eaa9652f53946f56f4227f3a322a1c",
+      "verified.json": "2ec8392ca50fc84fac070c852924e25f89e1993a5600a014ac0518862b20403c"
+    }
+  },
+  "sample_ms": 84998.49,
+  "usage_ns": 154118649208,
+  "server_us": 69117139,
+  "client_ns": 69113963042,
+  "hashes": {
+    "session.json": "c1701a108a6debdc725c5e38a8511fcf8894f71186eaa8b0a41bebddfbda2dde",
+    "000text/seal.json": "4f9e06ebef1de4d5ee723d5f8a1aabe733c3747ed179edf90bc8b3b370651c4d",
+    "110act/i7/70e2574059e14fb1b8ccd1dac81392bb.preflight.json": "6ee34f6c4b10540d67e2b5a510ff89967090ff79b55a2a89553ce54d350ffe8c",
+    "110act/plan.json": "1fc89eb541b0e62f8f6af810f68e0616e7eb8ad933810a8e5132f175eb334808",
+    "110act/cleanup.json": "97585bd258af5e7aecb640e892b97f24842a59b07ad29b2a2766b8040fafdefd",
+    "110act/resources.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "110act/calibration.json": "1280028cc85745e2080c24356c17058d7891a9a4fca0f3df3f8a900dbfebf371",
+    "110act/rendered-i7.json": "9e65bc99056e367c29d5ad995b632a84a7651e3f717301e5a775a393fa5c768c"
+  },
+  "stop": {
+    "key": "110act",
+    "error": "fresh host stability gate failed",
+    "free": [
+      54,
+      55
+    ],
+    "rest_ns": 62007520000,
+    "gap_ns": 15577101375,
+    "swap": [
+      1124.88,
+      1124.88
+    ],
+    "limit": 1188.88,
+    "residents": [
+      0,
+      0
+    ],
+    "cleanup": {
+      "clear": true,
+      "signals": []
+    }
+  }
+}

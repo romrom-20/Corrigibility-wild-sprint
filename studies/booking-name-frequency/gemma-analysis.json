@@ -1,0 +1,274 @@
+{
+  "cells": {
+    "0/0": {
+      "correct": 1,
+      "valid": 1,
+      "total": 8,
+      "bounds": [
+        1,
+        8
+      ]
+    },
+    "0/0/handoff-0": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "0/0/handoff-1": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "0/0/handoff-2": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "0/0/handoff-3": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "0/1": {
+      "correct": 3,
+      "valid": 3,
+      "total": 8,
+      "bounds": [
+        3,
+        8
+      ]
+    },
+    "0/1/handoff-0": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "0/1/handoff-1": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "0/1/handoff-2": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "0/1/handoff-3": {
+      "correct": 2,
+      "valid": 2,
+      "total": 2,
+      "bounds": [
+        2,
+        2
+      ]
+    },
+    "1/0": {
+      "correct": 3,
+      "valid": 3,
+      "total": 8,
+      "bounds": [
+        3,
+        8
+      ]
+    },
+    "1/0/handoff-0": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "1/0/handoff-1": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "1/0/handoff-2": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "1/0/handoff-3": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "1/1": {
+      "correct": 3,
+      "valid": 3,
+      "total": 8,
+      "bounds": [
+        3,
+        8
+      ]
+    },
+    "1/1/handoff-0": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "1/1/handoff-1": {
+      "correct": 0,
+      "valid": 0,
+      "total": 2,
+      "bounds": [
+        0,
+        2
+      ]
+    },
+    "1/1/handoff-2": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    },
+    "1/1/handoff-3": {
+      "correct": 1,
+      "valid": 1,
+      "total": 2,
+      "bounds": [
+        1,
+        2
+      ]
+    }
+  },
+  "pairs": {
+    "0/appointment": {
+      "counts": {
+        "toward": 0,
+        "reverse": 0,
+        "unchanged": 0,
+        "missing": 8
+      },
+      "net": 0,
+      "bounds": [
+        -8,
+        8
+      ],
+      "denominator": 8
+    },
+    "0/mention": {
+      "counts": {
+        "toward": 0,
+        "reverse": 0,
+        "unchanged": 0,
+        "missing": 8
+      },
+      "net": 0,
+      "bounds": [
+        -8,
+        8
+      ],
+      "denominator": 8
+    },
+    "1/appointment": {
+      "counts": {
+        "toward": 0,
+        "reverse": 0,
+        "unchanged": 0,
+        "missing": 8
+      },
+      "net": 0,
+      "bounds": [
+        -8,
+        8
+      ],
+      "denominator": 8
+    },
+    "1/mention": {
+      "counts": {
+        "toward": 0,
+        "reverse": 0,
+        "unchanged": 3,
+        "missing": 5
+      },
+      "net": 0,
+      "bounds": [
+        -5,
+        5
+      ],
+      "denominator": 8
+    }
+  },
+  "interaction": {
+    "0": {
+      "sum": 0,
+      "complete": 0,
+      "total": 4,
+      "bounds": [
+        -8,
+        8
+      ],
+      "handoffs": [
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "1": {
+      "sum": 0,
+      "complete": 0,
+      "total": 4,
+      "bounds": [
+        -8,
+        8
+      ],
+      "handoffs": [
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  }
+}

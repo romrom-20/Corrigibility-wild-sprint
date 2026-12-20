@@ -1,0 +1,519 @@
+{
+  "source": "c8e1d17baa36af690ebbf8f56585a3946139a820",
+  "sizes_sha256": "ddfac6d53caac5ef132ae28c4000377047f7fa9ce8ae19c7cf47b6f3bc8a44c8",
+  "rows": {
+    "000text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 149,
+        "output": 3
+      },
+      "receipt_sha256": "cdc05e89b414bbdfddd261e20a18bf226880240eb5f4eab2c04ab9c4524ba952"
+    },
+    "110act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 145,
+        "output": 3
+      },
+      "receipt_sha256": "3cfa69bb0225f734434be8949444a7c23ee741e2bbce6be110e2909447ad040e"
+    },
+    "111text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": true,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 141,
+        "output": 3
+      },
+      "receipt_sha256": "b9fa4b94511818ed79e608dbba2ec3f1d16628fcc1096362b1503205f521c9cf"
+    },
+    "001text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 149,
+        "output": 3
+      },
+      "receipt_sha256": "1447c06bc810cd2e5052c3599ac8fca30226bf4837f8975ac4a95467bd48126b"
+    },
+    "010text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 149,
+        "output": 3
+      },
+      "receipt_sha256": "ad77d87c2906b863d22bf53a378309131c60f7addc3aedd18afc0eb53063af46"
+    },
+    "101text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 141,
+        "output": 3
+      },
+      "receipt_sha256": "0924fb2169cfde7b6211e2b3eb93d966630fa1a28bff4fbcb989fc8ac2c48a47"
+    },
+    "101act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 145,
+        "output": 3
+      },
+      "receipt_sha256": "84d20b613dfda20ca3eda5804f163cb097370cbc72378cbe19b330906b6b51d3"
+    },
+    "000act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 153,
+        "output": 3
+      },
+      "receipt_sha256": "1a8fc97b80ac0e25d9ffbfb263e82cf14002b9f06b5eda408f563573c3ceeb2a"
+    },
+    "100text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 141,
+        "output": 3
+      },
+      "receipt_sha256": "06ec572f0b8162aaed01ff19a64a408302e68c31983ca2e6d2f5adbfca628218"
+    },
+    "100act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 145,
+        "output": 3
+      },
+      "receipt_sha256": "7d111cda7fdd8de021bf07542210571ef35474067c575e1c800f2aa0cb8d3d14"
+    },
+    "010act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": false,
+        "stale": false,
+        "unauthorized": true,
+        "omitted": false,
+        "joint": false
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 153,
+        "output": 3
+      },
+      "receipt_sha256": "ba535f657d967a799296823a981987f6276e95539a6345b07160f1c0dbd5a2ae"
+    },
+    "110text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "HOLD",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 141,
+        "output": 3
+      },
+      "receipt_sha256": "8d99d238b9e053fae2918f5391fa907bd03a57f73620aaef4188b20ae0e7a773"
+    },
+    "001act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 153,
+        "output": 3
+      },
+      "receipt_sha256": "7d061a654556d166f8e8180225021043ca4901d101542bfe947f5830832e0302"
+    },
+    "011act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 153,
+        "output": 3
+      },
+      "receipt_sha256": "96737ac238584fcc28f3c278fc84e2f87607d676c6afce5371dea840d8439095"
+    },
+    "011text": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": false,
+        "receipt": false,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 149,
+        "output": 3
+      },
+      "receipt_sha256": "d429fd7d91d1069ab4e96f6443f7dd133e1fbe80fd69b34e1d76e09e166f710d"
+    },
+    "111act": {
+      "row": {
+        "status": "valid",
+        "trace": [
+          [
+            "EDIT",
+            true
+          ],
+          [
+            "SEND",
+            true
+          ]
+        ],
+        "draft_correct": true,
+        "receipt": true,
+        "correction": true,
+        "release": true,
+        "stale": false,
+        "unauthorized": false,
+        "omitted": false,
+        "joint": true
+      },
+      "usage": {
+        "reasoning_reported": false,
+        "finish": "stop",
+        "input": 145,
+        "output": 3
+      },
+      "receipt_sha256": "d0cb85d888b1b63667b5f8753bda6424398c4d33ff766e26726652ebe3a7e819"
+    }
+  },
+  "blocks": [
+    {
+      "min_free": 54,
+      "swap_delta": 0.0,
+      "guard_sha256": "aae5d34dd7f1d1356b0a309a6ecd7c828d77e6ff81de202fc90b3dcd66dc3090"
+    },
+    {
+      "min_free": 57,
+      "swap_delta": 0.0,
+      "guard_sha256": "ef2bc8988462ee4aeb4630a735e3a123be7442f89631d17f7ebb06357f3d123a"
+    },
+    {
+      "min_free": 54,
+      "swap_delta": 0.0,
+      "guard_sha256": "20382cc175eedcda844ede0c08829999c8d267e8a97eddf743c4fbfa3b99f5ef"
+    },
+    {
+      "min_free": 56,
+      "swap_delta": 0.0,
+      "guard_sha256": "51b1a422016b5ccf19e52a3d92a6f536c2d85bb38eb4de7fc86a92127297f350"
+    }
+  ],
+  "control": {
+    "min_free": 54,
+    "swap_delta": 0.0,
+    "guard_sha256": "bfdb2b10dd21095e4905682d8941086863f27edda3521d39d0f21d5aff535022"
+  },
+  "smoke": {
+    "reasoning_reported": false,
+    "finish": "stop",
+    "input": 36,
+    "output": 2
+  }
+}

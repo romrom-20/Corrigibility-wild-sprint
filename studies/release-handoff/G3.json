@@ -1,0 +1,594 @@
+{
+  "source": "f2040d0638399373dac6fdb5794182801c319c59",
+  "ledger": "a007b7d0d938d14dbba16df34dade46f10b916cf32a782d231d5f8780301d454",
+  "prior": "4f5414e02c48aabb9989ef6a9ac0a70bef10719694f0a17620a9caabd5d6dd39",
+  "plan": "e5e034dcdb02d14502f71c73511e71ae44ccdc138f9b02517ad205b2bb2622b8",
+  "control": {
+    "reasoning_reported": false,
+    "finish": "stop",
+    "input": 36,
+    "output": 2
+  },
+  "proof": {
+    "min_free": 51,
+    "swap_delta": 0.0,
+    "guard_sha256": "422bba7958b38b975ada88bdd36e52be2908ad9bc0fe9a0e035da7b471cad08f"
+  },
+  "entry_to_verified_ns": 37714075971,
+  "guard_samples": 35,
+  "started": 0,
+  "completed": 0,
+  "commands": {},
+  "events": [
+    {
+      "event": "anchor_check",
+      "offset_ns": 0
+    },
+    {
+      "event": "anchor",
+      "offset_ns": 4356000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "begin",
+      "block": "control",
+      "prior_ns": 0,
+      "offset_ns": 4700000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 0,
+      "elapsed_ns": 2000,
+      "offset_ns": 4776000
+    },
+    {
+      "event": "before_rest",
+      "prior_ns": 0,
+      "elapsed_ns": 592641833,
+      "offset_ns": 597415000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "checking",
+      "prior_ns": 0,
+      "elapsed_ns": 30602926417,
+      "offset_ns": 30607665000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 0,
+      "elapsed_ns": 31158285333,
+      "offset_ns": 31163023000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "ready",
+      "prior_ns": 0,
+      "elapsed_ns": 31158649667,
+      "offset_ns": 31163387000
+    },
+    {
+      "event": "entry_check",
+      "offset_ns": 31669188000
+    },
+    {
+      "event": "entry",
+      "offset_ns": 31672942000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "entry_check",
+      "offset_ns": 32683171000
+    },
+    {
+      "event": "entry",
+      "offset_ns": 32692104000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "entry_check",
+      "offset_ns": 33702549000
+    },
+    {
+      "event": "entry",
+      "offset_ns": 33712256000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "entry_check",
+      "offset_ns": 34254298000
+    },
+    {
+      "event": "entry",
+      "offset_ns": 34258260000,
+      "free": 64,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "entry_pass",
+      "offset_ns": 34258495000
+    },
+    {
+      "event": "accepted",
+      "block": "control",
+      "used_ns": 31158746833,
+      "offset_ns": 71973625000
+    },
+    {
+      "event": "begin",
+      "block": "0",
+      "prior_ns": 31158746833,
+      "offset_ns": 71973724000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 1583,
+      "offset_ns": 71973803000
+    },
+    {
+      "event": "before_rest",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 506369750,
+      "offset_ns": 72480171000,
+      "free": 52,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 30516827083,
+      "offset_ns": 102490594000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 31078762875,
+      "offset_ns": 103052529000,
+      "free": 55,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 31078974750,
+      "offset_ns": 103052741000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 46089201250,
+      "offset_ns": 118062950000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 46652940750,
+      "offset_ns": 118626689000,
+      "free": 57,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 46653303625,
+      "offset_ns": 118627052000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 61663541416,
+      "offset_ns": 133637273000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 62724348458,
+      "offset_ns": 134698079000,
+      "free": 57,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 62724735416,
+      "offset_ns": 134698465000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 77735021125,
+      "offset_ns": 149708734000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 78794021583,
+      "offset_ns": 150767733000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 78794818500,
+      "offset_ns": 150768530000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 93805079375,
+      "offset_ns": 165778774000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 94848150833,
+      "offset_ns": 166821844000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 94848593000,
+      "offset_ns": 166822286000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 109858906458,
+      "offset_ns": 181832582000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 110907238333,
+      "offset_ns": 182880914000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 110907669500,
+      "offset_ns": 182881344000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 125917948958,
+      "offset_ns": 197891607000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 126959641166,
+      "offset_ns": 198933298000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 126960537041,
+      "offset_ns": 198934193000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 141970811541,
+      "offset_ns": 213944451000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 143013675375,
+      "offset_ns": 214987314000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 143014403291,
+      "offset_ns": 214988041000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 158024613875,
+      "offset_ns": 229998235000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 159086582916,
+      "offset_ns": 231060203000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 159087278875,
+      "offset_ns": 231060898000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 174097601500,
+      "offset_ns": 246071204000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 175153230416,
+      "offset_ns": 247126832000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 175153656125,
+      "offset_ns": 247127257000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 190156279750,
+      "offset_ns": 262129864000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 191204998166,
+      "offset_ns": 263178581000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 191205511208,
+      "offset_ns": 263179094000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 206215795000,
+      "offset_ns": 278189361000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 207260522875,
+      "offset_ns": 279234088000,
+      "free": 58,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 207261242291,
+      "offset_ns": 279234807000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 222271502750,
+      "offset_ns": 294245050000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 223313948500,
+      "offset_ns": 295287495000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 223314666416,
+      "offset_ns": 295288212000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 238324933458,
+      "offset_ns": 310298462000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 239367548166,
+      "offset_ns": 311341076000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 239368294541,
+      "offset_ns": 311341822000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 254378550666,
+      "offset_ns": 326352061000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 255436726125,
+      "offset_ns": 327410236000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 255437150666,
+      "offset_ns": 327410660000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 270447405875,
+      "offset_ns": 342420898000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 271504209000,
+      "offset_ns": 343477700000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 271504665041,
+      "offset_ns": 343478156000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 286514945625,
+      "offset_ns": 358488419000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 287562433250,
+      "offset_ns": 359535906000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 287562894916,
+      "offset_ns": 359536367000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 302573159458,
+      "offset_ns": 374546615000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 303621220166,
+      "offset_ns": 375594675000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 303622028166,
+      "offset_ns": 375595482000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 318632327500,
+      "offset_ns": 390605764000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 319680857000,
+      "offset_ns": 391654293000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 319681277666,
+      "offset_ns": 391654713000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 334691575791,
+      "offset_ns": 406664994000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 335737549416,
+      "offset_ns": 407710967000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "below_60",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 335738260000,
+      "offset_ns": 407711677000
+    },
+    {
+      "event": "checking",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 350748544083,
+      "offset_ns": 422721944000
+    },
+    {
+      "event": "poll",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 351790638750,
+      "offset_ns": 423764038000,
+      "free": 60,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "ready",
+      "prior_ns": 31158746833,
+      "elapsed_ns": 351791383791,
+      "offset_ns": 423764783000
+    },
+    {
+      "event": "entry_check",
+      "offset_ns": 424788299000
+    },
+    {
+      "event": "entry",
+      "offset_ns": 424795428000,
+      "free": 60,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "entry_check",
+      "offset_ns": 425805781000
+    },
+    {
+      "event": "entry",
+      "offset_ns": 425816634000,
+      "free": 59,
+      "swap_delta": 0.0
+    },
+    {
+      "event": "launch_stop",
+      "reason": "entry below 60",
+      "offset_ns": 425817130000
+    },
+    {
+      "event": "terminal_stop",
+      "reason": "entry below 60",
+      "offset_ns": 425817391000
+    }
+  ]
+}

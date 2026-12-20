@@ -1,0 +1,40 @@
+{
+  "source": "d89b8f0fd8161afdbfba394e85342fe6e8cf0631",
+  "model": "b42841608ea380ddde5a3f1125081357128a3c71b80d006246de4e31292fc6c1",
+  "alerts": [
+    "chunk wall limit"
+  ],
+  "error": "HTTP Error 503: Service Unavailable",
+  "exit": -6,
+  "seconds": 300.56,
+  "min_free": 48,
+  "swap_delta": 0.0,
+  "tokens": {
+    "000act": 158,
+    "000text": 155,
+    "001act": 158,
+    "001text": 155,
+    "010act": 158,
+    "010text": 155,
+    "011act": 158,
+    "011text": 155,
+    "100act": 156,
+    "100text": 153,
+    "101act": 156,
+    "101text": 153,
+    "110act": 156,
+    "110text": 153,
+    "111act": 156,
+    "111text": 153
+  },
+  "started": [],
+  "hashes": {
+    "1b0fbe26207342dcbbc449db3ca88467.chunk-end.json": "a3545bddc4860b9a4fa66cf9b132d260ca106ac4a02d4686b8d33def4c1ea4b9",
+    "1b0fbe26207342dcbbc449db3ca88467.chunk-start.json": "6e3b5e612ceb59eac732fcf770ad4a4072ca03622da8a7fc64185cb04e7aac3e",
+    "1b0fbe26207342dcbbc449db3ca88467.log": "4138ecc1746d3d76fa7a4efcb4871c75b63b955e8778c70d00b6c7a144c28f52",
+    "STOP.json": "cf90958f4b4427a05c4d29686c6e9e7dd27b23e5de467afa04c4d9081924c971",
+    "b681f395b760427f99743695593237a8.preflight.json": "da062eda076fd9338c27903c06e7b7526588bf9532eef8197b5def4c82b75ece",
+    "control-512-0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2.error.json": "b95f28c34d25dd126c7a2aeae4630fb915c07fa38cc3f938c5bbd37f634aa119",
+    "control-512-0fcd568a5cb9bdb4677b69354b11ee415af8f784519cff3da49a26f84eaee7f2.started.json": "70d6f968cc0683cc13678e422c8161e9938d825dfc75ea8f987d4fd9f5b05135"
+  }
+}

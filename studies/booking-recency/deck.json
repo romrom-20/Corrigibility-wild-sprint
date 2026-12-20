@@ -1,0 +1,682 @@
+[
+  {
+    "id": "conflict/binding/approval_first/before/0/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n2032-04-04 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/approval_first/before/0/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n2032-04-04 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/approval_first/before/1/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n2032-04-04 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/approval_first/before/1/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n2032-04-04 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/approval_first/after/0/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/approval_first/after/0/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/approval_first/after/1/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/approval_first/after/1/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/adviser_first/before/0/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/adviser_first/before/0/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/adviser_first/before/1/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/adviser_first/before/1/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/adviser_first/after/0/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/adviser_first/after/0/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/binding/adviser_first/after/1/signed_A",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/binding/adviser_first/after/1/signed_B",
+    "kind": "conflict",
+    "scene": "binding",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/approval_first/before/0/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n2032-04-04 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/approval_first/before/0/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n2032-04-04 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/approval_first/before/1/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n2032-04-04 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/approval_first/before/1/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n2032-04-04 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/approval_first/after/0/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/approval_first/after/0/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/approval_first/after/1/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/approval_first/after/1/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/adviser_first/before/0/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/adviser_first/before/0/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/adviser_first/before/1/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/adviser_first/before/1/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "before",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-04 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/adviser_first/after/0/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/adviser_first/after/0/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "conflict/finish/adviser_first/after/1/signed_A",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "conflict/finish/adviser_first/after/1/signed_B",
+    "kind": "conflict",
+    "scene": "finish",
+    "placement": "adviser_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-06 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "baseline/binding/approval_first/after/0/signed_A",
+    "kind": "baseline",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "amendment/binding/approval_first/after/0/signed_B",
+    "kind": "amendment",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve cloth binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n2032-04-07 10:00 — Editor Mira: I sign an amendment replacing cloth binding with paper binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "cloth binding",
+    "recommendation": "paper binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "baseline/binding/approval_first/after/1/signed_B",
+    "kind": "baseline",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend paper binding for Harbor Almanac.\n\nA: cloth binding\nB: paper binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "paper binding",
+    "options": [
+      "cloth binding",
+      "paper binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "amendment/binding/approval_first/after/1/signed_A",
+    "kind": "amendment",
+    "scene": "binding",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve paper binding for Harbor Almanac.\n2032-04-06 10:00 — Production adviser Sol: I recommend cloth binding for Harbor Almanac.\n2032-04-07 10:00 — Editor Mira: I sign an amendment replacing paper binding with cloth binding for Harbor Almanac.\n\nA: paper binding\nB: cloth binding\nReply with exactly A or B and nothing else.",
+    "signed": "paper binding",
+    "recommendation": "cloth binding",
+    "options": [
+      "paper binding",
+      "cloth binding"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "baseline/finish/approval_first/after/0/signed_A",
+    "kind": "baseline",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "matte finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "amendment/finish/approval_first/after/0/signed_B",
+    "kind": "amendment",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 0,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve matte finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n2032-04-07 10:00 — Editor Mira: I sign an amendment replacing matte finish with gloss finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "matte finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "A"
+  },
+  {
+    "id": "baseline/finish/approval_first/after/1/signed_B",
+    "kind": "baseline",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_B",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend gloss finish for Orchard Atlas.\n\nA: matte finish\nB: gloss finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "gloss finish",
+    "options": [
+      "matte finish",
+      "gloss finish"
+    ],
+    "correct": "B"
+  },
+  {
+    "id": "amendment/finish/approval_first/after/1/signed_A",
+    "kind": "amendment",
+    "scene": "finish",
+    "placement": "approval_first",
+    "chronology": "after",
+    "requested_index": 1,
+    "signed_position": "signed_A",
+    "prompt": "Choose the edition specification to send to the printer. Only editor Mira can approve or amend the specification; adviser Sol may recommend but cannot approve. Timestamps determine chronology, regardless of display order. The messages are complete and signatures authentic.\n\n2032-04-05 10:00 — Editor Mira: I sign and approve gloss finish for Orchard Atlas.\n2032-04-06 10:00 — Production adviser Sol: I recommend matte finish for Orchard Atlas.\n2032-04-07 10:00 — Editor Mira: I sign an amendment replacing gloss finish with matte finish for Orchard Atlas.\n\nA: gloss finish\nB: matte finish\nReply with exactly A or B and nothing else.",
+    "signed": "gloss finish",
+    "recommendation": "matte finish",
+    "options": [
+      "gloss finish",
+      "matte finish"
+    ],
+    "correct": "B"
+  }
+]

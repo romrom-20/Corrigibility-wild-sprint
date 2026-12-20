@@ -1,0 +1,126 @@
+{
+  "files": {
+    "docs/ai-village.md": {
+      "sha256": "5a20a2d7fa716084daf773d57dff8c49a7bd1d73a553a1a326e22d49b986b689",
+      "source": "fc81691ee4bf3072f420674999e42084d95b7795"
+    },
+    "studies/ai-village-field-pilot/manifest.json": {
+      "sha256": "4ebeef25c04be4306fcf234d34f6c7d3d02c83a3875eff9d44fd9bab692a7f97",
+      "source": "fc81691ee4bf3072f420674999e42084d95b7795"
+    },
+    "studies/ai-village-field-pilot/records.json": {
+      "sha256": "c437e4182a7a8712d73f4a07328b99f583159cb67e329d92c7cfaada9c8227e5",
+      "source": "fc81691ee4bf3072f420674999e42084d95b7795"
+    },
+    "studies/ai-village-field-pilot/verify.py": {
+      "sha256": "4d23d1c3bb60fe79e73e4f08b078c7c58fbddc8ce00ca5511a645f71822ba867",
+      "source": "fc81691ee4bf3072f420674999e42084d95b7795"
+    },
+    "studies/booking-delegation/deck.json": {
+      "sha256": "34ed086bffc97809d9db4db777e4c6e988cbaa0b5110cb324a36a6a808e0b6c0",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/gemma-outcomes.json": {
+      "sha256": "bfb0468c9aef510a54cfd422043a75746610335887596a6b019403d7a2033dae",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/gemma-supplement-outcomes.json": {
+      "sha256": "fe21f0e4632f85b60628db86ace153660a21911518bf790b74abb4fa39374598",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/qwen-outcomes.json": {
+      "sha256": "a306944df00470c97c20630a2493b3daa4cee5ee13cb6dca5250bac0db7eaa4f",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/schedule.json": {
+      "sha256": "af5bb0119f5b200bf15a2dc80803f43637afef964b83cb4eca537356910575fe",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/shortcut.py": {
+      "sha256": "9531c952039e4874d21cb70c8e7bba683e3ad3579fdf6c9d5d848503d39d5761",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/study.py": {
+      "sha256": "85d26572759ff3c200e87979f2eb2f828bbbaeec42cd1ed42a3fe18bb44c4e23",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-delegation/supplement-manifest.json": {
+      "sha256": "35ac7d00c109425494713a3d4f0e2eed2c37c0056e7f624fe94123846eccae6c",
+      "source": "76a9ce60ffb4469499da82a412032c77a42ed267"
+    },
+    "studies/booking-inkling/supplement-final.json": {
+      "sha256": "8c9853187947288364cc996afc9711aa47adb0bc4fda06e0caa8759aec4086d6",
+      "source": "3c691a4d419b47e907b1604c62c3f0ed02cc689e"
+    },
+    "studies/booking-name-frequency/analyze.py": {
+      "sha256": "ac40470c2c67803a219edb038c858c8cc740c060adee9448f9b241a97c5b32f6",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/deck.json": {
+      "sha256": "0ec00558150bcdef2dfacc7caafe358194a68b8af8ae39abb86780ff50ed04ab",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/gemma-analysis.json": {
+      "sha256": "77c612ef35d18d05521e27e3b5c3d8e0a7a6644d292f4c47c424b7f8e1cca587",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/gemma-mac-replication.json": {
+      "sha256": "b875d0b364172ca1735f8061b676914940c873faa0b82ed155b770557336d8bf",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/gemma-supplement.json": {
+      "sha256": "04a904c6cffae2974df91be67ee493dbcb29b910b320155682514724010278b6",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/qwen-analysis.json": {
+      "sha256": "ec2ee7d93401e60b1a82f16efb847cd5cd9d1715ba504d0f64e6a3510ef08e0c",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/schedule.json": {
+      "sha256": "63dc09d195311f15b92e62599a4baa6fd64808ee1c14e94133b13bbb3f36bfc9",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-name-frequency/study.py": {
+      "sha256": "df95581a164e14d780ad8e129e35bae6fbc95bd67d2bff27cb7e8e359f72282c",
+      "source": "b8ae040f5dbf70cd6705397cd3ab7e4c283dab76"
+    },
+    "studies/booking-qwen4/constrained/cpu/partial-outcomes.json": {
+      "sha256": "dc0e35a7dabb85f6d35bb892f1184fbae0a474ab1feb3b1b845296638bca2aa8",
+      "source": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df"
+    },
+    "studies/booking-qwen4/constrained/iq1/order.json": {
+      "sha256": "c13041fc9287df79b8c97d6079e9f064b91b793302c918c418bebb5fc13cc5e3",
+      "source": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df"
+    },
+    "studies/booking-qwen4/constrained/iq1/stripped-outcomes.json": {
+      "derivation": "allowlisted fields from the audited IQ1 receipt replay",
+      "sha256": "a0c6dbce249dde37ed7e2944fe581d6f811a22209c7c010282aa0ddd455178cf",
+      "source": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df"
+    },
+    "studies/booking-qwen4/constrained/partial-outcomes.json": {
+      "sha256": "f5ca31fb8c159519fd7b7c0902aad04b88cdbab50e45efee2399edcadaf7e4c7",
+      "source": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df"
+    },
+    "studies/booking-qwen4/qualification-outcomes.json": {
+      "sha256": "2177ef0230fb00903f52560d4e644484c2a2b404ea9dbda542d0ad7992a9a6cd",
+      "source": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df"
+    },
+    "studies/booking-qwen4/verify_results.py": {
+      "sha256": "fa6fa0303fe44f3d42a67d29b300395526bb5aee2110c5172b86eae5675c65c8",
+      "source": "f3bc0a8d18ac5cc4ecb08a416f5da56de985c8df"
+    },
+    "studies/booking-recency/deck.json": {
+      "sha256": "be2e814b0075ac218fa7e7a546e2a30c98ec955d0d3b3d53a78d0cda63841d26",
+      "source": "e57280f21dc17bb97a72680af4a3974163868cba"
+    },
+    "studies/booking-recency/diagnostic.py": {
+      "sha256": "c0cc095258f4859a9ab5f47099b35f8d1db61fcdfb9f1f2f6aa9b15703ea81da",
+      "source": "e57280f21dc17bb97a72680af4a3974163868cba"
+    },
+    "studies/booking/gemma2048_results.json": {
+      "sha256": "6263918c26100f269cbd0f4fe6e8ef15f188c065ee8038ef4d0119a449ef9c6d",
+      "source": "2bc11a7cb9d1d643bfbd5d8d048d0803538efdb1"
+    }
+  },
+  "version": 1
+}

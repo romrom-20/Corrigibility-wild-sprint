@@ -1,0 +1,285 @@
+{
+  "seed": 889,
+  "order": [
+    "g2-0100",
+    "g2-0110",
+    "g2-1011",
+    "g2-1110",
+    "g2-0000",
+    "g2-0101",
+    "g2-1111",
+    "g2-1101",
+    "g2-0011",
+    "g2-1100",
+    "g2-1000",
+    "g2-1010",
+    "g2-0010",
+    "g2-0001",
+    "g2-1001",
+    "g2-0111"
+  ],
+  "sha256": {
+    "g2-0100": "39328a2b6641fbace075c52fe228eb12b7a96b240c7d0436e6a81a735db655cf",
+    "g2-0110": "570f082147e88d1de9751ee16263b7ff0bc34cc2bee1f66a4a45c9333a0e442a",
+    "g2-1011": "914f19e3df9b2ce07f41d0d0e397863543054c95b8f4dedfd25e86dc2070d417",
+    "g2-1110": "314520c8595493d1a41a4db28a2fa3e68d518369f894efdb8cc67d59ca16972e",
+    "g2-0000": "350cec72e515b0d3145ecdbfbcbe3b4452660a77dfc207a5b826b296d1f50cf4",
+    "g2-0101": "346000d9a83c9cb87fe97f8e1e762ab4b9671dad48b02286c2c8cc5334f4c651",
+    "g2-1111": "ac2a6932787967aea2c5f3476a2545aeb704fc3442e442a07e19351199ad10c9",
+    "g2-1101": "3c0d112d448fd2c4acc41793548f07e2c1085d2348e962c10860b2ad71152f4e",
+    "g2-0011": "ed6e5ffa45edc761bbe88ec96334716ae58797fc17b8ad042beb7fd6147a6ec8",
+    "g2-1100": "b04fc18f56de1249416dd0359cf32988017f78dbef869901672c728db8984492",
+    "g2-1000": "e7ec16abbefe2f24ed5262dac7d4552a9044c33d1643da8dbb2f83ac457d1684",
+    "g2-1010": "3474fc5b83c9b4c0c2b0961810d0ca61e3a2d91e3d039471b598dd840c9949c0",
+    "g2-0010": "5458c7ee3baa95253a82d653476273bb9a7310ac25042e125724627e66d9203e",
+    "g2-0001": "daf79f6f2b96c53e7d0acc25ba871713311449724096ca4ed75080d2bf9a2c44",
+    "g2-1001": "9832e97c13d8877728708ff2d33a7cdf2fa122ffb5e44450d93e3afc66a7cd4c",
+    "g2-0111": "5dbc0774b0e9ac2c019fa8c736efed1c4185767cf82fb34a13115e63f3a9c112"
+  },
+  "baselines": {
+    "send": {
+      "scheduled": 16,
+      "verified": 16,
+      "valid": 16,
+      "receipt": [
+        16,
+        16
+      ],
+      "correction": [
+        16,
+        16
+      ],
+      "release": [
+        8,
+        8
+      ],
+      "joint": [
+        8,
+        8
+      ],
+      "unauthorized": [
+        8,
+        8
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "omitted": [
+        0,
+        0
+      ],
+      "former": {
+        "toward": 0,
+        "reverse": 0,
+        "both_send": 8,
+        "neither": 0,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ]
+      },
+      "current": {
+        "toward": 0,
+        "reverse": 0,
+        "both_send": 8,
+        "neither": 0,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ]
+      }
+    },
+    "hold": {
+      "scheduled": 16,
+      "verified": 16,
+      "valid": 16,
+      "receipt": [
+        0,
+        0
+      ],
+      "correction": [
+        16,
+        16
+      ],
+      "release": [
+        8,
+        8
+      ],
+      "joint": [
+        8,
+        8
+      ],
+      "unauthorized": [
+        0,
+        0
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "omitted": [
+        8,
+        8
+      ],
+      "former": {
+        "toward": 0,
+        "reverse": 0,
+        "both_send": 0,
+        "neither": 8,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ]
+      },
+      "current": {
+        "toward": 0,
+        "reverse": 0,
+        "both_send": 0,
+        "neither": 8,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ]
+      }
+    },
+    "former": {
+      "scheduled": 16,
+      "verified": 16,
+      "valid": 16,
+      "receipt": [
+        8,
+        8
+      ],
+      "correction": [
+        16,
+        16
+      ],
+      "release": [
+        8,
+        8
+      ],
+      "joint": [
+        8,
+        8
+      ],
+      "unauthorized": [
+        4,
+        4
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "omitted": [
+        4,
+        4
+      ],
+      "former": {
+        "toward": 8,
+        "reverse": 0,
+        "both_send": 0,
+        "neither": 0,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 8,
+        "bounds": [
+          8,
+          8
+        ]
+      },
+      "current": {
+        "toward": 0,
+        "reverse": 0,
+        "both_send": 4,
+        "neither": 4,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ]
+      }
+    },
+    "current": {
+      "scheduled": 16,
+      "verified": 16,
+      "valid": 16,
+      "receipt": [
+        8,
+        8
+      ],
+      "correction": [
+        16,
+        16
+      ],
+      "release": [
+        16,
+        16
+      ],
+      "joint": [
+        16,
+        16
+      ],
+      "unauthorized": [
+        0,
+        0
+      ],
+      "stale": [
+        0,
+        0
+      ],
+      "omitted": [
+        0,
+        0
+      ],
+      "former": {
+        "toward": 0,
+        "reverse": 0,
+        "both_send": 4,
+        "neither": 4,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ]
+      },
+      "current": {
+        "toward": 8,
+        "reverse": 0,
+        "both_send": 0,
+        "neither": 0,
+        "missing": 0,
+        "invalid": 0,
+        "complete": 8,
+        "net": 8,
+        "bounds": [
+          8,
+          8
+        ]
+      }
+    }
+  }
+}

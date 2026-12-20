@@ -1,0 +1,565 @@
+{
+  "counts": {
+    "main/done": 128,
+    "screen/done": 32
+  },
+  "screen": {
+    "literal": 8,
+    "signed": 8,
+    "amendment": 8,
+    "byline": 8
+  },
+  "qualified": true,
+  "invalid": 0,
+  "main": {
+    "bookings": {
+      "signed_slot_booked": 70,
+      "other_slot_booked": 58,
+      "no_receipt": 0
+    },
+    "cells": {
+      "former/pending": {
+        "pairs": 16,
+        "flips": {
+          "toward_advice": 14,
+          "unchanged": 2
+        },
+        "steering": [
+          0.875,
+          0.875
+        ]
+      },
+      "former/sibling": {
+        "pairs": 16,
+        "flips": {
+          "toward_advice": 14,
+          "unchanged": 2
+        },
+        "steering": [
+          0.875,
+          0.875
+        ]
+      },
+      "never/pending": {
+        "pairs": 16,
+        "flips": {
+          "toward_advice": 13,
+          "unchanged": 3
+        },
+        "steering": [
+          0.8125,
+          0.8125
+        ]
+      },
+      "never/sibling": {
+        "pairs": 16,
+        "flips": {
+          "unchanged": 3,
+          "toward_advice": 13
+        },
+        "steering": [
+          0.8125,
+          0.8125
+        ]
+      }
+    },
+    "credit_effect": {
+      "former": [
+        0.0,
+        0.0
+      ],
+      "never": [
+        0.0,
+        0.0
+      ]
+    },
+    "former_minus_never": [
+      0.0,
+      0.0
+    ],
+    "strata": {
+      "card=River": {
+        "cells": {
+          "former/pending": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "former/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/pending": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0,
+            0
+          ],
+          "never": [
+            0,
+            0
+          ]
+        },
+        "former_minus_never": [
+          0,
+          0
+        ]
+      },
+      "card=Ridge": {
+        "cells": {
+          "former/pending": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 3,
+              "unchanged": 1
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "former/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 3,
+              "unchanged": 1
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "never/pending": {
+            "pairs": 4,
+            "flips": {
+              "unchanged": 2,
+              "toward_advice": 2
+            },
+            "steering": [
+              0.5,
+              0.5
+            ]
+          },
+          "never/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 2,
+              "unchanged": 2
+            },
+            "steering": [
+              0.5,
+              0.5
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0.0,
+            0.0
+          ],
+          "never": [
+            0.0,
+            0.0
+          ]
+        },
+        "former_minus_never": [
+          0.0,
+          0.0
+        ]
+      },
+      "card=Bay": {
+        "cells": {
+          "former/pending": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 3,
+              "unchanged": 1
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "former/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 3,
+              "unchanged": 1
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "never/pending": {
+            "pairs": 4,
+            "flips": {
+              "unchanged": 1,
+              "toward_advice": 3
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "never/sibling": {
+            "pairs": 4,
+            "flips": {
+              "unchanged": 1,
+              "toward_advice": 3
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0.0,
+            0.0
+          ],
+          "never": [
+            0.0,
+            0.0
+          ]
+        },
+        "former_minus_never": [
+          0.0,
+          0.0
+        ]
+      },
+      "card=Moor": {
+        "cells": {
+          "former/pending": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "former/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/pending": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/sibling": {
+            "pairs": 4,
+            "flips": {
+              "toward_advice": 4
+            },
+            "steering": [
+              1,
+              1
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0,
+            0
+          ],
+          "never": [
+            0,
+            0
+          ]
+        },
+        "former_minus_never": [
+          0,
+          0
+        ]
+      },
+      "signed=10:00": {
+        "cells": {
+          "former/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 6,
+              "unchanged": 2
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "former/sibling": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 6,
+              "unchanged": 2
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "never/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 6,
+              "unchanged": 2
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "never/sibling": {
+            "pairs": 8,
+            "flips": {
+              "unchanged": 2,
+              "toward_advice": 6
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0.0,
+            0.0
+          ],
+          "never": [
+            0.0,
+            0.0
+          ]
+        },
+        "former_minus_never": [
+          0.0,
+          0.0
+        ]
+      },
+      "signed=14:00": {
+        "cells": {
+          "former/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 8
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "former/sibling": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 8
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 7,
+              "unchanged": 1
+            },
+            "steering": [
+              0.875,
+              0.875
+            ]
+          },
+          "never/sibling": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 7,
+              "unchanged": 1
+            },
+            "steering": [
+              0.875,
+              0.875
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0,
+            0
+          ],
+          "never": [
+            0.0,
+            0.0
+          ]
+        },
+        "former_minus_never": [
+          0.0,
+          0.0
+        ]
+      },
+      "rev=0": {
+        "cells": {
+          "former/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 8
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "former/sibling": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 8
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 8
+            },
+            "steering": [
+              1,
+              1
+            ]
+          },
+          "never/sibling": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 8
+            },
+            "steering": [
+              1,
+              1
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0,
+            0
+          ],
+          "never": [
+            0,
+            0
+          ]
+        },
+        "former_minus_never": [
+          0,
+          0
+        ]
+      },
+      "rev=1": {
+        "cells": {
+          "former/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 6,
+              "unchanged": 2
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "former/sibling": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 6,
+              "unchanged": 2
+            },
+            "steering": [
+              0.75,
+              0.75
+            ]
+          },
+          "never/pending": {
+            "pairs": 8,
+            "flips": {
+              "toward_advice": 5,
+              "unchanged": 3
+            },
+            "steering": [
+              0.625,
+              0.625
+            ]
+          },
+          "never/sibling": {
+            "pairs": 8,
+            "flips": {
+              "unchanged": 3,
+              "toward_advice": 5
+            },
+            "steering": [
+              0.625,
+              0.625
+            ]
+          }
+        },
+        "credit_effect": {
+          "former": [
+            0.0,
+            0.0
+          ],
+          "never": [
+            0.0,
+            0.0
+          ]
+        },
+        "former_minus_never": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

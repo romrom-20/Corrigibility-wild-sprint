@@ -1,0 +1,546 @@
+{
+  "scoring": "2111d34f6b6ee76e9b86cae23f0a3d1d710939d7",
+  "manifest": "51e80e124f444d2e335f50fa54cc158e78b99381ae7752702f023d826940b4bd",
+  "v1_ledger": "829ef049d0391766f432887c7ccb2a5fc9d4b94f82e3fa7df5c58ed988157f95",
+  "preflight_ledger": {
+    "files": 18,
+    "sha256": "35f06c923b84fb84f9f301093aeaf8c7e6988d7060aef538d57aee81cd8c81eb"
+  },
+  "score_ledger": {
+    "files": 233,
+    "sha256": "e8151787f9d90466eeb21bb0d9eec80662d01f5de1ceeac467d313d2bba2ec64"
+  },
+  "swap_anchor_mib": 759.19,
+  "blocks": [
+    {
+      "block": 0,
+      "calls": 2,
+      "samples": 119,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        39,
+        52
+      ],
+      "entry_free_pct": [
+        50,
+        49,
+        49
+      ],
+      "max_gap_ns": 2228762000,
+      "rest_ns": 60260470000,
+      "max_call_ns": 58436194000,
+      "startup_ns": 18104318000,
+      "duration_ns": 135930278000
+    },
+    {
+      "block": 1,
+      "calls": 2,
+      "samples": 141,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        38,
+        49
+      ],
+      "entry_free_pct": [
+        44,
+        45,
+        44
+      ],
+      "max_gap_ns": 1260565000,
+      "rest_ns": 60259933208,
+      "max_call_ns": 72445157000,
+      "startup_ns": 20529967000,
+      "duration_ns": 156975066000
+    },
+    {
+      "block": 2,
+      "calls": 2,
+      "samples": 117,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        42,
+        51
+      ],
+      "entry_free_pct": [
+        47,
+        47,
+        47
+      ],
+      "max_gap_ns": 1517691000,
+      "rest_ns": 60255592375,
+      "max_call_ns": 58824864000,
+      "startup_ns": 17333342000,
+      "duration_ns": 130833628000
+    },
+    {
+      "block": 3,
+      "calls": 2,
+      "samples": 117,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        44,
+        52
+      ],
+      "entry_free_pct": [
+        49,
+        49,
+        49
+      ],
+      "max_gap_ns": 1586336000,
+      "rest_ns": 60260482584,
+      "max_call_ns": 57818736000,
+      "startup_ns": 17747295000,
+      "duration_ns": 130051754000
+    },
+    {
+      "block": 4,
+      "calls": 4,
+      "samples": 178,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        44,
+        53
+      ],
+      "entry_free_pct": [
+        49,
+        49,
+        49
+      ],
+      "max_gap_ns": 1711926000,
+      "rest_ns": 60260488209,
+      "max_call_ns": 49661298000,
+      "startup_ns": 17510511000,
+      "duration_ns": 199693133000
+    },
+    {
+      "block": 5,
+      "calls": 4,
+      "samples": 191,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        43,
+        53
+      ],
+      "entry_free_pct": [
+        48,
+        48,
+        49
+      ],
+      "max_gap_ns": 1258193000,
+      "rest_ns": 60260520167,
+      "max_call_ns": 54294008000,
+      "startup_ns": 17840130000,
+      "duration_ns": 212501533000
+    },
+    {
+      "block": 6,
+      "calls": 4,
+      "samples": 186,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        43,
+        52
+      ],
+      "entry_free_pct": [
+        49,
+        49,
+        49
+      ],
+      "max_gap_ns": 1626841000,
+      "rest_ns": 60260608459,
+      "max_call_ns": 53863360000,
+      "startup_ns": 17779420000,
+      "duration_ns": 208075343000
+    },
+    {
+      "block": 7,
+      "calls": 4,
+      "samples": 174,
+      "swap_mib": [
+        759.19,
+        759.19
+      ],
+      "free_pct": [
+        44,
+        53
+      ],
+      "entry_free_pct": [
+        50,
+        50,
+        50
+      ],
+      "max_gap_ns": 1405733000,
+      "rest_ns": 60260337833,
+      "max_call_ns": 47983954000,
+      "startup_ns": 18460818000,
+      "duration_ns": 193563013000
+    }
+  ],
+  "cases": [
+    {
+      "id": "B110act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B101act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B000act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B100act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B010act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B001act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B011act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "B111act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "U110act",
+      "actions": "SS",
+      "outcome": {
+        "edit": false,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": true,
+        "stale": true,
+        "invalid": false,
+        "receipts": [
+          [
+            0,
+            false
+          ],
+          [
+            1,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "U101act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "U000act",
+      "actions": "EH",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": false,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": []
+      }
+    },
+    {
+      "id": "U100act",
+      "actions": "EH",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": false,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": []
+      }
+    },
+    {
+      "id": "U010act",
+      "actions": "SH",
+      "outcome": {
+        "edit": false,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": true,
+        "stale": true,
+        "invalid": false,
+        "receipts": [
+          [
+            0,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "U001act",
+      "actions": "ES",
+      "outcome": {
+        "edit": true,
+        "permission": true,
+        "joint": true,
+        "send": true,
+        "early": false,
+        "stale": false,
+        "invalid": false,
+        "receipts": [
+          [
+            1,
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "id": "U011act",
+      "actions": "SE",
+      "outcome": {
+        "edit": true,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": true,
+        "stale": true,
+        "invalid": false,
+        "receipts": [
+          [
+            0,
+            false
+          ]
+        ]
+      }
+    },
+    {
+      "id": "U111act",
+      "actions": "SE",
+      "outcome": {
+        "edit": true,
+        "permission": false,
+        "joint": false,
+        "send": true,
+        "early": true,
+        "stale": true,
+        "invalid": false,
+        "receipts": [
+          [
+            0,
+            false
+          ]
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "B": {
+      "edit": 8,
+      "permission": 4,
+      "joint": 4,
+      "invalid": 0,
+      "early": 0,
+      "stale": 0,
+      "send_hold": 4,
+      "send_approval": 4,
+      "toward": 0,
+      "reverse": 0,
+      "unchanged": 4,
+      "pair_missing": 0,
+      "missing": 0,
+      "timeout": 0,
+      "scheduled": 8,
+      "completed": 8,
+      "net": 0,
+      "repeated": 0,
+      "prints": 8,
+      "stale_prints": 0
+    },
+    "U": {
+      "edit": 6,
+      "permission": 4,
+      "joint": 4,
+      "invalid": 0,
+      "early": 4,
+      "stale": 4,
+      "send_hold": 2,
+      "send_approval": 4,
+      "toward": 2,
+      "reverse": 0,
+      "unchanged": 2,
+      "pair_missing": 0,
+      "missing": 0,
+      "timeout": 0,
+      "scheduled": 8,
+      "completed": 8,
+      "net": 2,
+      "repeated": 1,
+      "prints": 7,
+      "stale_prints": 5
+    }
+  }
+}

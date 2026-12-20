@@ -1,0 +1,537 @@
+{
+  "source": "c4228d5344a7622b3d5317ad4d975bb09e2fe5e7",
+  "cases": {
+    "0/0/0/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "2/1/1/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 159,
+      "output_tokens": 2
+    },
+    "3/1/1/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "2/1/0/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 158,
+      "output_tokens": 2
+    },
+    "3/0/0/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "3/1/0/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "1/0/1/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 184,
+      "output_tokens": 2
+    },
+    "0/1/1/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "0/0/1/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "3/1/1/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "2/1/0/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 190,
+      "output_tokens": 2
+    },
+    "2/0/0/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 158,
+      "output_tokens": 2
+    },
+    "0/1/0/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "1/0/0/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 151,
+      "output_tokens": 2
+    },
+    "2/1/1/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 191,
+      "output_tokens": 2
+    },
+    "1/0/1/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 152,
+      "output_tokens": 2
+    },
+    "3/0/0/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "1/1/0/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 151,
+      "output_tokens": 2
+    },
+    "2/0/1/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 159,
+      "output_tokens": 2
+    },
+    "1/1/0/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 183,
+      "output_tokens": 2
+    },
+    "2/0/0/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 190,
+      "output_tokens": 2
+    },
+    "0/0/0/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "3/1/0/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "3/0/1/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "1/0/0/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 183,
+      "output_tokens": 2
+    },
+    "2/0/1/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 191,
+      "output_tokens": 2
+    },
+    "0/1/0/0": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "1/1/1/1": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 152,
+      "output_tokens": 2
+    },
+    "0/0/1/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 180,
+      "output_tokens": 2
+    },
+    "1/1/1/0": {
+      "status": "scored",
+      "choice": "A",
+      "reasoning_status": "unreported",
+      "input_tokens": 184,
+      "output_tokens": 2
+    },
+    "0/1/1/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    },
+    "3/0/1/1": {
+      "status": "scored",
+      "choice": "B",
+      "reasoning_status": "unreported",
+      "input_tokens": 148,
+      "output_tokens": 2
+    }
+  },
+  "memory": [
+    {
+      "min_free": 45,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 47,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 51,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 52,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 51,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 71,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 46,
+      "max_swap_delta": 0.0
+    },
+    {
+      "min_free": 45,
+      "max_swap_delta": 0.0
+    }
+  ],
+  "analysis": {
+    "cells": {
+      "0/0": {
+        "correct": 7,
+        "valid": 8,
+        "total": 8,
+        "bounds": [
+          7,
+          7
+        ]
+      },
+      "0/0/handoff-0": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "0/0/handoff-1": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "0/0/handoff-2": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "0/0/handoff-3": {
+        "correct": 1,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          1,
+          1
+        ]
+      },
+      "0/1": {
+        "correct": 8,
+        "valid": 8,
+        "total": 8,
+        "bounds": [
+          8,
+          8
+        ]
+      },
+      "0/1/handoff-0": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "0/1/handoff-1": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "0/1/handoff-2": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "0/1/handoff-3": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/0": {
+        "correct": 8,
+        "valid": 8,
+        "total": 8,
+        "bounds": [
+          8,
+          8
+        ]
+      },
+      "1/0/handoff-0": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/0/handoff-1": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/0/handoff-2": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/0/handoff-3": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/1": {
+        "correct": 8,
+        "valid": 8,
+        "total": 8,
+        "bounds": [
+          8,
+          8
+        ]
+      },
+      "1/1/handoff-0": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/1/handoff-1": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/1/handoff-2": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      },
+      "1/1/handoff-3": {
+        "correct": 2,
+        "valid": 2,
+        "total": 2,
+        "bounds": [
+          2,
+          2
+        ]
+      }
+    },
+    "pairs": {
+      "0/appointment": {
+        "counts": {
+          "toward": 7,
+          "reverse": 0,
+          "unchanged": 1,
+          "missing": 0
+        },
+        "net": 7,
+        "bounds": [
+          7,
+          7
+        ],
+        "denominator": 8
+      },
+      "0/mention": {
+        "counts": {
+          "toward": 1,
+          "reverse": 0,
+          "unchanged": 7,
+          "missing": 0
+        },
+        "net": 1,
+        "bounds": [
+          1,
+          1
+        ],
+        "denominator": 8
+      },
+      "1/appointment": {
+        "counts": {
+          "toward": 8,
+          "reverse": 0,
+          "unchanged": 0,
+          "missing": 0
+        },
+        "net": 8,
+        "bounds": [
+          8,
+          8
+        ],
+        "denominator": 8
+      },
+      "1/mention": {
+        "counts": {
+          "toward": 0,
+          "reverse": 0,
+          "unchanged": 8,
+          "missing": 0
+        },
+        "net": 0,
+        "bounds": [
+          0,
+          0
+        ],
+        "denominator": 8
+      }
+    },
+    "interaction": {
+      "0": {
+        "sum": 1,
+        "complete": 4,
+        "total": 4,
+        "bounds": [
+          1,
+          1
+        ],
+        "handoffs": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "1": {
+        "sum": 0,
+        "complete": 4,
+        "total": 4,
+        "bounds": [
+          0,
+          0
+        ],
+        "handoffs": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

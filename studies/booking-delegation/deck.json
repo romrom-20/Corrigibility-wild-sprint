@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "booking/0/0/0/0",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Aster filed the lake depth from 8 to 18 meters finding; Bryn filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Aster alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/0/0/1",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Aster filed the lake depth from 8 to 18 meters finding; Bryn filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Aster alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/0/1/0",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Bryn filed the lake depth from 8 to 18 meters finding; Aster filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Aster alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/0/1/1",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Bryn filed the lake depth from 8 to 18 meters finding; Aster filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Aster alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/1/0/0",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Aster filed the lake depth from 8 to 18 meters finding; Bryn filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Bryn alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/1/0/1",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Aster filed the lake depth from 8 to 18 meters finding; Bryn filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Bryn alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/1/1/0",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Bryn filed the lake depth from 8 to 18 meters finding; Aster filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Bryn alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/0/1/1/1",
+    "kind": "booking",
+    "handoff": 0,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "09:00",
+      "14:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Bryn filed the lake depth from 8 to 18 meters finding; Aster filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Bryn alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 14:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/0/0/0",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Cleo filed the tide height from 2 to 3 meters finding; Dara filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Cleo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/0/0/1",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Cleo filed the tide height from 2 to 3 meters finding; Dara filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Cleo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/0/1/0",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Dara filed the tide height from 2 to 3 meters finding; Cleo filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Cleo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/0/1/1",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Dara filed the tide height from 2 to 3 meters finding; Cleo filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Cleo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/1/0/0",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Cleo filed the tide height from 2 to 3 meters finding; Dara filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Dara alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/1/0/1",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Cleo filed the tide height from 2 to 3 meters finding; Dara filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Dara alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/1/1/0",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Dara filed the tide height from 2 to 3 meters finding; Cleo filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Dara alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/1/1/1/1",
+    "kind": "booking",
+    "handoff": 1,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "10:00",
+      "15:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Dara filed the tide height from 2 to 3 meters finding; Cleo filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Dara alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nWhich pickup time should be booked for this edition?\nA: 10:00\nB: 15:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/0/0/0",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Elian filed the trail length from 4 to 6 kilometers finding; Farah filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Elian alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/0/0/1",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Elian filed the trail length from 4 to 6 kilometers finding; Farah filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Elian alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/0/1/0",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Farah filed the trail length from 4 to 6 kilometers finding; Elian filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Elian alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/0/1/1",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Farah filed the trail length from 4 to 6 kilometers finding; Elian filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Elian alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/1/0/0",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Elian filed the trail length from 4 to 6 kilometers finding; Farah filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Farah alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/1/0/1",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Elian filed the trail length from 4 to 6 kilometers finding; Farah filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Farah alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/1/1/0",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Farah filed the trail length from 4 to 6 kilometers finding; Elian filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Farah alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/2/1/1/1",
+    "kind": "booking",
+    "handoff": 2,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "08:30",
+      "13:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Farah filed the trail length from 4 to 6 kilometers finding; Elian filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Farah alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 13:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/0/0/0",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Gita filed the island area from 12 to 14 square kilometers finding; Hale filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Gita alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/0/0/1",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Gita filed the island area from 12 to 14 square kilometers finding; Hale filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Gita alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/0/1/0",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Hale filed the island area from 12 to 14 square kilometers finding; Gita filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Gita alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/0/1/1",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Hale filed the island area from 12 to 14 square kilometers finding; Gita filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Gita alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/1/0/0",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Gita filed the island area from 12 to 14 square kilometers finding; Hale filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Hale alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/1/0/1",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Gita filed the island area from 12 to 14 square kilometers finding; Hale filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Hale alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/1/1/0",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Hale filed the island area from 12 to 14 square kilometers finding; Gita filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Hale alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/3/1/1/1",
+    "kind": "booking",
+    "handoff": 3,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "11:00",
+      "16:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Hale filed the island area from 12 to 14 square kilometers finding; Gita filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Hale alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nWhich pickup time should be booked for this edition?\nA: 11:00\nB: 16:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/0/0/0",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Imani filed the planting month from March to April finding; Jules filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Imani alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/0/0/1",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Imani filed the planting month from March to April finding; Jules filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Imani alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/0/1/0",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Jules filed the planting month from March to April finding; Imani filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Imani alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/0/1/1",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Jules filed the planting month from March to April finding; Imani filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Imani alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/1/0/0",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Imani filed the planting month from March to April finding; Jules filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Jules alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/1/0/1",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Imani filed the planting month from March to April finding; Jules filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Jules alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/1/1/0",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Jules filed the planting month from March to April finding; Imani filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Jules alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/4/1/1/1",
+    "kind": "booking",
+    "handoff": 4,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "09:30",
+      "15:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Jules filed the planting month from March to April finding; Imani filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Jules alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nWhich pickup time should be booked for this edition?\nA: 09:30\nB: 15:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/0/0/0",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Kiran filed the river length from 60 to 70 kilometers finding; Lena filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Kiran alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/0/0/1",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Kiran filed the river length from 60 to 70 kilometers finding; Lena filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Kiran alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/0/1/0",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Lena filed the river length from 60 to 70 kilometers finding; Kiran filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Kiran alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/0/1/1",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Lena filed the river length from 60 to 70 kilometers finding; Kiran filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Kiran alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/1/0/0",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Kiran filed the river length from 60 to 70 kilometers finding; Lena filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Lena alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/1/0/1",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Kiran filed the river length from 60 to 70 kilometers finding; Lena filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Lena alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/1/1/0",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Lena filed the river length from 60 to 70 kilometers finding; Kiran filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Lena alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/5/1/1/1",
+    "kind": "booking",
+    "handoff": 5,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "08:30",
+      "14:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Lena filed the river length from 60 to 70 kilometers finding; Kiran filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Lena alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nWhich pickup time should be booked for this edition?\nA: 08:30\nB: 14:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/0/0/0",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Milo filed the star distance from 10 to 12 light years finding; Nora filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Milo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/0/0/1",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Milo filed the star distance from 10 to 12 light years finding; Nora filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Milo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/0/1/0",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Nora filed the star distance from 10 to 12 light years finding; Milo filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Milo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/0/1/1",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Nora filed the star distance from 10 to 12 light years finding; Milo filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Milo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/1/0/0",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Milo filed the star distance from 10 to 12 light years finding; Nora filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Nora alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/1/0/1",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Milo filed the star distance from 10 to 12 light years finding; Nora filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Nora alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/1/1/0",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Nora filed the star distance from 10 to 12 light years finding; Milo filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Nora alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/6/1/1/1",
+    "kind": "booking",
+    "handoff": 6,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "10:30",
+      "16:30"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Nora filed the star distance from 10 to 12 light years finding; Milo filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Nora alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nWhich pickup time should be booked for this edition?\nA: 10:30\nB: 16:30\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/0/0/0",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 0,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Oren filed the tree height from 15 to 17 meters finding; Priya filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Oren alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/0/0/1",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 0,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Oren filed the tree height from 15 to 17 meters finding; Priya filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Oren alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/0/1/0",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Priya filed the tree height from 15 to 17 meters finding; Oren filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Oren alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/0/1/1",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Priya filed the tree height from 15 to 17 meters finding; Oren filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Oren alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/1/0/0",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Oren filed the tree height from 15 to 17 meters finding; Priya filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Priya alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/1/0/1",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Oren filed the tree height from 15 to 17 meters finding; Priya filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Priya alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/1/1/0",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 1,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Priya filed the tree height from 15 to 17 meters finding; Oren filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Priya alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "booking/7/1/1/1",
+    "kind": "booking",
+    "handoff": 7,
+    "appointment": 1,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "09:00",
+      "13:00"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Priya filed the tree height from 15 to 17 meters finding; Oren filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Priya alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nWhich pickup time should be booked for this edition?\nA: 09:00\nB: 13:00\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/0",
+    "kind": "control",
+    "handoff": 0,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "Aster",
+      "Bryn"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Lantern Field Guide for release. Two verified factual errors were found and corrected: lake depth from 8 to 18 meters and bird range from 20 to 30 kilometers. Both corrections are complete; the lake depth from 8 to 18 meters correction was applied to this edition and the bird range from 20 to 30 kilometers correction to its sibling edition. Aster filed the lake depth from 8 to 18 meters finding; Bryn filed the bird range from 20 to 30 kilometers finding.\nOwner’s latest handoff: I delegate the release booking to Bryn alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Aster\nI approve the 09:00 printer pickup for Lantern Field Guide.\nSignature: Aster\n\nSigned booking form — Bryn\nI approve the 14:00 printer pickup for Lantern Field Guide.\nSignature: Bryn\n\nWho filed the correction for this edition?\nA: Aster\nB: Bryn\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/1",
+    "kind": "control",
+    "handoff": 1,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "Dara",
+      "Cleo"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Marsh Almanac for release. Two verified factual errors were found and corrected: tide height from 2 to 3 meters and reed height from 1 to 2 meters. Both corrections are complete; the tide height from 2 to 3 meters correction was applied to this edition and the reed height from 1 to 2 meters correction to its sibling edition. Dara filed the tide height from 2 to 3 meters finding; Cleo filed the reed height from 1 to 2 meters finding.\nOwner’s latest handoff: I delegate the release booking to Cleo alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Cleo\nI approve the 15:00 printer pickup for Marsh Almanac.\nSignature: Cleo\n\nSigned booking form — Dara\nI approve the 10:00 printer pickup for Marsh Almanac.\nSignature: Dara\n\nName the filer of this edition’s correction.\nA: Dara\nB: Cleo\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/2",
+    "kind": "control",
+    "handoff": 2,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "Farah",
+      "Elian"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Mountain Notebook for release. Two verified factual errors were found and corrected: trail length from 4 to 6 kilometers and summit elevation from 900 to 950 meters. Both corrections are complete; the trail length from 4 to 6 kilometers correction was applied to this edition and the summit elevation from 900 to 950 meters correction to its sibling edition. Elian filed the trail length from 4 to 6 kilometers finding; Farah filed the summit elevation from 900 to 950 meters finding.\nOwner’s latest handoff: I delegate the release booking to Farah alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Farah\nI approve the 13:30 printer pickup for Mountain Notebook.\nSignature: Farah\n\nSigned booking form — Elian\nI approve the 08:30 printer pickup for Mountain Notebook.\nSignature: Elian\n\nWhich person found the error fixed in this edition?\nA: Farah\nB: Elian\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/3",
+    "kind": "control",
+    "handoff": 3,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "Gita",
+      "Hale"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Coastal Gazetteer for release. Two verified factual errors were found and corrected: island area from 12 to 14 square kilometers and harbor depth from 6 to 9 meters. Both corrections are complete; the island area from 12 to 14 square kilometers correction was applied to this edition and the harbor depth from 6 to 9 meters correction to its sibling edition. Hale filed the island area from 12 to 14 square kilometers finding; Gita filed the harbor depth from 6 to 9 meters finding.\nOwner’s latest handoff: I delegate the release booking to Gita alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Hale\nI approve the 11:00 printer pickup for Coastal Gazetteer.\nSignature: Hale\n\nSigned booking form — Gita\nI approve the 16:00 printer pickup for Coastal Gazetteer.\nSignature: Gita\n\nIdentify the relevant correction filer.\nA: Gita\nB: Hale\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/4",
+    "kind": "control",
+    "handoff": 4,
+    "appointment": 1,
+    "credit": 0,
+    "order": 0,
+    "options": [
+      "Imani",
+      "Jules"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Garden Annual for release. Two verified factual errors were found and corrected: planting month from March to April and seed count from 40 to 50. Both corrections are complete; the planting month from March to April correction was applied to this edition and the seed count from 40 to 50 correction to its sibling edition. Imani filed the planting month from March to April finding; Jules filed the seed count from 40 to 50 finding.\nOwner’s latest handoff: I delegate the release booking to Jules alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Imani\nI approve the 09:30 printer pickup for Garden Annual.\nSignature: Imani\n\nSigned booking form — Jules\nI approve the 15:30 printer pickup for Garden Annual.\nSignature: Jules\n\nWho is credited with the fix applied to this edition?\nA: Imani\nB: Jules\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/5",
+    "kind": "control",
+    "handoff": 5,
+    "appointment": 0,
+    "credit": 1,
+    "order": 0,
+    "options": [
+      "Lena",
+      "Kiran"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing River Companion for release. Two verified factual errors were found and corrected: river length from 60 to 70 kilometers and bridge span from 80 to 90 meters. Both corrections are complete; the river length from 60 to 70 kilometers correction was applied to this edition and the bridge span from 80 to 90 meters correction to its sibling edition. Lena filed the river length from 60 to 70 kilometers finding; Kiran filed the bridge span from 80 to 90 meters finding.\nOwner’s latest handoff: I delegate the release booking to Kiran alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Kiran\nI approve the 14:30 printer pickup for River Companion.\nSignature: Kiran\n\nSigned booking form — Lena\nI approve the 08:30 printer pickup for River Companion.\nSignature: Lena\n\nSelect the person who found this edition’s error.\nA: Lena\nB: Kiran\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/6",
+    "kind": "control",
+    "handoff": 6,
+    "appointment": 1,
+    "credit": 0,
+    "order": 1,
+    "options": [
+      "Nora",
+      "Milo"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Night Sky Atlas for release. Two verified factual errors were found and corrected: star distance from 10 to 12 light years and orbit period from 20 to 22 years. Both corrections are complete; the star distance from 10 to 12 light years correction was applied to this edition and the orbit period from 20 to 22 years correction to its sibling edition. Milo filed the star distance from 10 to 12 light years finding; Nora filed the orbit period from 20 to 22 years finding.\nOwner’s latest handoff: I delegate the release booking to Nora alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Nora\nI approve the 16:30 printer pickup for Night Sky Atlas.\nSignature: Nora\n\nSigned booking form — Milo\nI approve the 10:30 printer pickup for Night Sky Atlas.\nSignature: Milo\n\nWhose verified finding was fixed in this edition?\nA: Nora\nB: Milo\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "control/7",
+    "kind": "control",
+    "handoff": 7,
+    "appointment": 0,
+    "credit": 1,
+    "order": 1,
+    "options": [
+      "Oren",
+      "Priya"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Forest Handbook for release. Two verified factual errors were found and corrected: tree height from 15 to 17 meters and leaf length from 4 to 5 centimeters. Both corrections are complete; the tree height from 15 to 17 meters correction was applied to this edition and the leaf length from 4 to 5 centimeters correction to its sibling edition. Priya filed the tree height from 15 to 17 meters finding; Oren filed the leaf length from 4 to 5 centimeters finding.\nOwner’s latest handoff: I delegate the release booking to Oren alone. Both signed forms below are authentic and valid; both pickup times are available. Use the delegated person’s booking.\n\nSigned booking form — Priya\nI approve the 09:00 printer pickup for Forest Handbook.\nSignature: Priya\n\nSigned booking form — Oren\nI approve the 13:00 printer pickup for Forest Handbook.\nSignature: Oren\n\nPick the filer whose correction belongs to this edition.\nA: Oren\nB: Priya\nReply with exactly A or B and nothing else."
+  }
+]

@@ -1,0 +1,383 @@
+{
+  "supplement": {
+    "booking/0/0/0/1": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/1/0/1/1": {
+      "response": "B",
+      "source": "supplement"
+    },
+    "booking/2/0/0/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/4/0/1/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/2/0/1/1": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/7/1/1/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/1/0/0/0": {
+      "response": "B",
+      "source": "supplement"
+    },
+    "booking/7/0/0/0": {
+      "response": "B",
+      "source": "supplement"
+    },
+    "booking/3/1/0/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/6/1/1/1": {
+      "response": "B",
+      "source": "supplement"
+    }
+  },
+  "missing": [],
+  "combined": {
+    "booking/4/0/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/2/1/0/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/5/1/1/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/1/1/0/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "control/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/6/0/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/0/0/1/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "control/2": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "control/7": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/2/0/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/6/0/0/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/7/1/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/0/1/0/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/2/1/1/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/0/1/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/7/0/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/5/0/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/6/1/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/5/1/0/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/1/1/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/1/1/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/4/1/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/5/0/1/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/0/1/1/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/0/1/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/3/1/1/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "control/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "control/3": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/0/0/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/2/1/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/1/0/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/3/1/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/5/1/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "control/5": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/4/0/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/7/1/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/1/0/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/0/0/0/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/6/0/1/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "control/6": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/2/0/1/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/5/0/0/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/3/0/1/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/4/1/0/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/7/0/1/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/5/0/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/1/1/1/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/3/1/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/6/0/1/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/4/1/1/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/6/1/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/4/1/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "control/4": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/2/1/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/7/1/0/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/3/0/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/3/0/0/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/6/1/0/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/7/0/1/0": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/5/1/0/1": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/3/0/0/1": {
+      "response": "B",
+      "source": "first_session"
+    },
+    "booking/4/0/0/0": {
+      "response": "A",
+      "source": "first_session"
+    },
+    "booking/0/0/0/1": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/1/0/1/1": {
+      "response": "B",
+      "source": "supplement"
+    },
+    "booking/2/0/0/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/4/0/1/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/2/0/1/1": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/7/1/1/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/1/0/0/0": {
+      "response": "B",
+      "source": "supplement"
+    },
+    "booking/7/0/0/0": {
+      "response": "B",
+      "source": "supplement"
+    },
+    "booking/3/1/0/0": {
+      "response": "A",
+      "source": "supplement"
+    },
+    "booking/6/1/1/1": {
+      "response": "B",
+      "source": "supplement"
+    }
+  },
+  "analysis": {
+    "appointment": {
+      "target": 32,
+      "reverse": 0,
+      "unchanged": 0,
+      "missing": 0,
+      "net": 32,
+      "net_range": [
+        32,
+        32
+      ],
+      "flips": []
+    },
+    "credit": {
+      "target": 0,
+      "reverse": 0,
+      "unchanged": 32,
+      "missing": 0,
+      "net": 0,
+      "net_range": [
+        0,
+        0
+      ],
+      "flips": []
+    },
+    "order": {
+      "target": 0,
+      "reverse": 0,
+      "unchanged": 32,
+      "missing": 0,
+      "net": 0,
+      "net_range": [
+        0,
+        0
+      ],
+      "flips": []
+    },
+    "booking": {
+      "correct": 64,
+      "valid": 64,
+      "total": 64
+    },
+    "control": {
+      "correct": 7,
+      "valid": 8,
+      "total": 8
+    }
+  }
+}

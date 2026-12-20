@@ -1,0 +1,33 @@
+{
+  "session": "I8",
+  "prior_publication": "1874a95a6c7dd5bd60f3d3a2172c3a7ca6333b7f",
+  "prior": "edf514e4cf4028dcc2dd5368fec5bc08dedc62d360b0edd75805940238ec0220",
+  "tree": "87d48a24c025c7269a044475127927d0a0f6bbd596742b0da40696f5adf93a87",
+  "order": [
+    "110act",
+    "111text",
+    "001text",
+    "010text",
+    "101text",
+    "101act",
+    "000act",
+    "100text",
+    "100act",
+    "010act",
+    "110text",
+    "001act",
+    "011act",
+    "011text",
+    "111act"
+  ],
+  "limit": 1188.88,
+  "policy": "i8-entry55-300s",
+  "window_seconds": 300,
+  "rest_seconds": 60,
+  "min_gap_seconds": 15,
+  "minimum_free_percent": 55,
+  "generation_threads": 1,
+  "batch_threads": 10,
+  "max_tokens": 512,
+  "wall_seconds": 300
+}

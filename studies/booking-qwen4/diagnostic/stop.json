@@ -1,0 +1,21 @@
+{
+  "caller": "acquire.py:237",
+  "entry_samples": null,
+  "error": "RuntimeError: entry memory gate failed",
+  "exit_code": 1,
+  "phase": "preflight",
+  "post_exit": {
+    "desktop_idle": true,
+    "free_percent": 55,
+    "host_clear": true,
+    "lock_released": true,
+    "swap_mib": 1308.56
+  },
+  "preflight_files": [],
+  "provenance": "Manual transcription after exit from terminal exception, filesystem inspection and separate cleanup check",
+  "recorded_at": "2026-12-14T17:14:22.518837+00:00",
+  "score_directory": false,
+  "server_started": false,
+  "source": "c8decabc4590ef7275622fdb7492c189495f6cd7",
+  "validator": "13361e388b3a734649876bab7f831645d57bfb5a:studies/booking-qwen4/constrained/iq1/score.py:101"
+}

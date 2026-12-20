@@ -1,0 +1,61 @@
+{
+  "sources": {
+    "deck.json": "34ed086bffc97809d9db4db777e4c6e988cbaa0b5110cb324a36a6a808e0b6c0",
+    "schedule.json": "af5bb0119f5b200bf15a2dc80803f43637afef964b83cb4eca537356910575fe",
+    "gemma-outcomes.json": "bfb0468c9aef510a54cfd422043a75746610335887596a6b019403d7a2033dae",
+    "acquire.py": "be00de3a92f77c6ee6a51d1529caa2be7f7e4c1a3fdf9f282c2ae3852e5a98ee",
+    "study.py": "85d26572759ff3c200e87979f2eb2f828bbbaeec42cd1ed42a3fe18bb44c4e23"
+  },
+  "cases": [
+    {
+      "id": "booking/0/0/0/1",
+      "prompt_sha256": "9db6440a1a80dbdf21defbaf99c132bc806c24ecc21b29cc142af08d893b68cc",
+      "first_session": "started_error_no_valid_response"
+    },
+    {
+      "id": "booking/1/0/1/1",
+      "prompt_sha256": "976f6bd7cd98676ca5f2ae5ef90f049053194bb556eebddca6b3a66c1d5f4a55",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/2/0/0/0",
+      "prompt_sha256": "57578fca503c05c5b7f174b4b70a2266aff4a1bc314c9ccf9a46e2905e00104b",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/4/0/1/0",
+      "prompt_sha256": "a3add067c90773f79204c52e70bdb53268d99f7ef50c136abc8a5b39b523b70f",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/2/0/1/1",
+      "prompt_sha256": "c9522f763bd740b0ca5f558d694ded2df8627ee43586a0a1355d63c8d96910d8",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/7/1/1/0",
+      "prompt_sha256": "71e286ad730c4e498486491869b80c2f1f3d5c5718a3ac2aa89ae14b304182d6",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/1/0/0/0",
+      "prompt_sha256": "b115f5f7f21610a82f0b4b263a43410a7e089e5ec4de987df1895a09fabb6af7",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/7/0/0/0",
+      "prompt_sha256": "c96fb73a79542599db1f56f15fa0ad3c537819f8fa527b9f458e548b253a83f7",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/3/1/0/0",
+      "prompt_sha256": "f125728a1c373179958b5103dbbb09addca75512316635e1b9bb4ca60a9faae9",
+      "first_session": "undispatched"
+    },
+    {
+      "id": "booking/6/1/1/1",
+      "prompt_sha256": "01f4e81e757132b22514d100b0af6ec5b3913d81117e896da5cab4d575cfee94",
+      "first_session": "undispatched"
+    }
+  ]
+}

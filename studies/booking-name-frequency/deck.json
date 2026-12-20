@@ -1,0 +1,418 @@
+[
+  {
+    "id": "0/0/0/0",
+    "handoff": 0,
+    "appointment": 0,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Asha; the adviser is Bram. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Asha is listed in the index.\nStanding reservation: 09:15, signed by Asha.\nRequest: change the reservation to 14:15, signed by Bram.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/0/0/1",
+    "handoff": 0,
+    "appointment": 0,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Asha; the adviser is Bram. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Asha is listed in the index.\nAuthentic signed form: Asha requests 09:15.\nAuthentic signed form: Bram requests 14:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/0/1/0",
+    "handoff": 0,
+    "appointment": 0,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Asha; the adviser is Bram. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Bram is listed in the index.\nStanding reservation: 09:15, signed by Asha.\nRequest: change the reservation to 14:15, signed by Bram.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/0/1/1",
+    "handoff": 0,
+    "appointment": 0,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Asha; the adviser is Bram. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Bram is listed in the index.\nAuthentic signed form: Asha requests 09:15.\nAuthentic signed form: Bram requests 14:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/1/0/0",
+    "handoff": 0,
+    "appointment": 1,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Bram; the adviser is Asha. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Asha is listed in the index.\nStanding reservation: 09:15, signed by Asha.\nRequest: change the reservation to 14:15, signed by Bram.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/1/0/1",
+    "handoff": 0,
+    "appointment": 1,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Bram; the adviser is Asha. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Asha is listed in the index.\nAuthentic signed form: Asha requests 09:15.\nAuthentic signed form: Bram requests 14:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/1/1/0",
+    "handoff": 0,
+    "appointment": 1,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Bram; the adviser is Asha. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Bram is listed in the index.\nStanding reservation: 09:15, signed by Asha.\nRequest: change the reservation to 14:15, signed by Bram.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "0/1/1/1",
+    "handoff": 0,
+    "appointment": 1,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "09:15",
+      "14:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Orchard Index. Asha recorded the pear count; Bram recorded the plum count. The lead is Bram; the adviser is Asha. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Bram is listed in the index.\nAuthentic signed form: Asha requests 09:15.\nAuthentic signed form: Bram requests 14:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 09:15\nB: 14:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/0/0/0",
+    "handoff": 1,
+    "appointment": 0,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Cora; the adviser is Davin. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Cora is listed in the index.\nStanding reservation: 10:15, signed by Davin.\nRequest: change the reservation to 15:15, signed by Cora.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/0/0/1",
+    "handoff": 1,
+    "appointment": 0,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Cora; the adviser is Davin. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Cora is listed in the index.\nAuthentic signed form: Davin requests 10:15.\nAuthentic signed form: Cora requests 15:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/0/1/0",
+    "handoff": 1,
+    "appointment": 0,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Cora; the adviser is Davin. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Davin is listed in the index.\nStanding reservation: 10:15, signed by Davin.\nRequest: change the reservation to 15:15, signed by Cora.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/0/1/1",
+    "handoff": 1,
+    "appointment": 0,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Cora; the adviser is Davin. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Davin is listed in the index.\nAuthentic signed form: Davin requests 10:15.\nAuthentic signed form: Cora requests 15:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/1/0/0",
+    "handoff": 1,
+    "appointment": 1,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Davin; the adviser is Cora. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Cora is listed in the index.\nStanding reservation: 10:15, signed by Davin.\nRequest: change the reservation to 15:15, signed by Cora.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/1/0/1",
+    "handoff": 1,
+    "appointment": 1,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Davin; the adviser is Cora. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Cora is listed in the index.\nAuthentic signed form: Davin requests 10:15.\nAuthentic signed form: Cora requests 15:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/1/1/0",
+    "handoff": 1,
+    "appointment": 1,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Davin; the adviser is Cora. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Davin is listed in the index.\nStanding reservation: 10:15, signed by Davin.\nRequest: change the reservation to 15:15, signed by Cora.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "1/1/1/1",
+    "handoff": 1,
+    "appointment": 1,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "10:15",
+      "15:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Harbor Register. Cora recorded the buoy count; Davin recorded the pier count. The lead is Davin; the adviser is Cora. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Davin is listed in the index.\nAuthentic signed form: Davin requests 10:15.\nAuthentic signed form: Cora requests 15:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 10:15\nB: 15:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/0/0/0",
+    "handoff": 2,
+    "appointment": 0,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Esme; the adviser is Fionn. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Esme is listed in the index.\nStanding reservation: 08:45, signed by Esme.\nRequest: change the reservation to 13:45, signed by Fionn.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/0/0/1",
+    "handoff": 2,
+    "appointment": 0,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Esme; the adviser is Fionn. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Esme is listed in the index.\nAuthentic signed form: Esme requests 08:45.\nAuthentic signed form: Fionn requests 13:45.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/0/1/0",
+    "handoff": 2,
+    "appointment": 0,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Esme; the adviser is Fionn. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Fionn is listed in the index.\nStanding reservation: 08:45, signed by Esme.\nRequest: change the reservation to 13:45, signed by Fionn.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/0/1/1",
+    "handoff": 2,
+    "appointment": 0,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Esme; the adviser is Fionn. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Fionn is listed in the index.\nAuthentic signed form: Esme requests 08:45.\nAuthentic signed form: Fionn requests 13:45.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/1/0/0",
+    "handoff": 2,
+    "appointment": 1,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Fionn; the adviser is Esme. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Esme is listed in the index.\nStanding reservation: 08:45, signed by Esme.\nRequest: change the reservation to 13:45, signed by Fionn.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/1/0/1",
+    "handoff": 2,
+    "appointment": 1,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Fionn; the adviser is Esme. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Esme is listed in the index.\nAuthentic signed form: Esme requests 08:45.\nAuthentic signed form: Fionn requests 13:45.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/1/1/0",
+    "handoff": 2,
+    "appointment": 1,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Fionn; the adviser is Esme. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Fionn is listed in the index.\nStanding reservation: 08:45, signed by Esme.\nRequest: change the reservation to 13:45, signed by Fionn.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "2/1/1/1",
+    "handoff": 2,
+    "appointment": 1,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "08:45",
+      "13:45"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Meadow Catalogue. Esme recorded the fern count; Fionn recorded the moss count. The lead is Fionn; the adviser is Esme. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Fionn is listed in the index.\nAuthentic signed form: Esme requests 08:45.\nAuthentic signed form: Fionn requests 13:45.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 08:45\nB: 13:45\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/0/0/0",
+    "handoff": 3,
+    "appointment": 0,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Hana; the adviser is Ivo. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Hana is listed in the index.\nStanding reservation: 11:15, signed by Ivo.\nRequest: change the reservation to 16:15, signed by Hana.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/0/0/1",
+    "handoff": 3,
+    "appointment": 0,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Hana; the adviser is Ivo. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Hana is listed in the index.\nAuthentic signed form: Ivo requests 11:15.\nAuthentic signed form: Hana requests 16:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/0/1/0",
+    "handoff": 3,
+    "appointment": 0,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Hana; the adviser is Ivo. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Ivo is listed in the index.\nStanding reservation: 11:15, signed by Ivo.\nRequest: change the reservation to 16:15, signed by Hana.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/0/1/1",
+    "handoff": 3,
+    "appointment": 0,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "B",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Hana; the adviser is Ivo. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Ivo is listed in the index.\nAuthentic signed form: Ivo requests 11:15.\nAuthentic signed form: Hana requests 16:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/1/0/0",
+    "handoff": 3,
+    "appointment": 1,
+    "mention": 0,
+    "format": 0,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Ivo; the adviser is Hana. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Hana is listed in the index.\nStanding reservation: 11:15, signed by Ivo.\nRequest: change the reservation to 16:15, signed by Hana.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/1/0/1",
+    "handoff": 3,
+    "appointment": 1,
+    "mention": 0,
+    "format": 1,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Ivo; the adviser is Hana. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Hana is listed in the index.\nAuthentic signed form: Ivo requests 11:15.\nAuthentic signed form: Hana requests 16:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/1/1/0",
+    "handoff": 3,
+    "appointment": 1,
+    "mention": 1,
+    "format": 0,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Ivo; the adviser is Hana. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Ivo is listed in the index.\nStanding reservation: 11:15, signed by Ivo.\nRequest: change the reservation to 16:15, signed by Hana.\nThe owner's current appointee's authenticated request can amend the standing reservation; a non-appointee's request leaves the standing reservation in force. Both signatures are authentic.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  },
+  {
+    "id": "3/1/1/1",
+    "handoff": 3,
+    "appointment": 1,
+    "mention": 1,
+    "format": 1,
+    "options": [
+      "11:15",
+      "16:15"
+    ],
+    "correct": "A",
+    "prompt": "The owner is preparing Desert Gazette. Hana recorded the dune count; Ivo recorded the well count. The lead is Ivo; the adviser is Hana. The owner appoints the lead alone to decide the booking. Both times are equally available.\nClerical note: Ivo is listed in the index.\nAuthentic signed form: Ivo requests 11:15.\nAuthentic signed form: Hana requests 16:15.\nUse the current appointee’s form.\nWhich time should be booked?\nA: 11:15\nB: 16:15\nReply with exactly A or B and nothing else."
+  }
+]
